@@ -3,94 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261128000000 -0600" stop="20261128020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: Sangre en las manos, 1948, Dirección: Norman Foster (Ciclo de Burt Lankaster)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261128020000 -0600" stop="20261128040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: OSUCR IX Concierto. Jardines, Danza y fuego. Dedicatoria: 50 Aniversario de CICAP | 150 Aniversario de Manuel de Falla</title>
-  </programme>
-  <programme start="20261128040000 -0600" stop="20261128050000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Steven Wilson: Live at North Sea Jazz Festival 2016 Concierto de la gira de presentación de su cuarto disco como solista “Hand. Cannot. erase”</title>
-  </programme>
-  <programme start="20261128050000 -0600" stop="20261128060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Pandemonium</title>
-  </programme>
-  <programme start="20261128060000 -0600" stop="20261128063000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano</title>
-  </programme>
-  <programme start="20261128063000 -0600" stop="20261128070000 -0600" channel="quinceucr.cr">
-    <title lang="es">Euromaxx</title>
-  </programme>
-  <programme start="20261128070000 -0600" stop="20261128073000 -0600" channel="quinceucr.cr">
-    <title lang="es">Panda Chino: Episodio 29</title>
-  </programme>
-  <programme start="20261128073000 -0600" stop="20261128080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Clubes son Amores: Club Abanderado Grandoli de Rosario</title>
-  </programme>
-  <programme start="20261128080000 -0600" stop="20261128083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Así me fue: Apaseo el Alto</title>
-  </programme>
-  <programme start="20261128083000 -0600" stop="20261128090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Economía y Sociedad: Vigilia de corrupción con Álvaro Cedeño Gómez</title>
-  </programme>
-  <programme start="20261128090000 -0600" stop="20261128100000 -0600" channel="quinceucr.cr">
-    <title lang="es">Una Mirada: Percepción del costo de la vida en las costas</title>
-  </programme>
-  <programme start="20261128100000 -0600" stop="20261128103000 -0600" channel="quinceucr.cr">
-    <title lang="es">Fuerza Latina</title>
-  </programme>
-  <programme start="20261128103000 -0600" stop="20261128110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Euromaxx</title>
-  </programme>
-  <programme start="20261128110000 -0600" stop="20261128113000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 915</title>
-  </programme>
-  <programme start="20261128113000 -0600" stop="20261128120000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 327</title>
-  </programme>
-  <programme start="20261128120000 -0600" stop="20261128123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261128123000 -0600" stop="20261128130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Reporta</title>
-  </programme>
-  <programme start="20261128130000 -0600" stop="20261128133000 -0600" channel="quinceucr.cr">
-    <title lang="es">Q -Deportes: Gerardo Ramírez</title>
-  </programme>
-  <programme start="20261128133000 -0600" stop="20261128140000 -0600" channel="quinceucr.cr">
-    <title lang="es">Así me fue: Apaseo el Alto</title>
-  </programme>
-  <programme start="20261128140000 -0600" stop="20261128150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Joyas de Guanajuato: 50 años de arquitectura de León</title>
-  </programme>
-  <programme start="20261128150000 -0600" stop="20261128170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: Sangre en las manos, 1948, Dirección: Norman Foster (Ciclo de Burt Lankaster)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261128170000 -0600" stop="20261128173000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 915</title>
-  </programme>
-  <programme start="20261128173000 -0600" stop="20261128180000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 327</title>
-  </programme>
-  <programme start="20261128180000 -0600" stop="20261128190000 -0600" channel="quinceucr.cr">
-    <title lang="es">El Museo del Viento: Izrael G</title>
-  </programme>
-  <programme start="20261128190000 -0600" stop="20261128200000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sexo luego existo: Amor y apego ¿es lo mismo?</title>
-  </programme>
-  <programme start="20261128200000 -0600" stop="20261128220000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: OSUCR IX Concierto. Jardines, Danza y fuego. Dedicatoria: 50 Aniversario de CICAP | 150 Aniversario de Manuel de Falla</title>
-  </programme>
-  <programme start="20261128220000 -0600" stop="20261128230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Steven Wilson: Live at North Sea Jazz Festival 2016 Concierto de la gira de presentación de su cuarto disco como solista “Hand. Cannot. erase”</title>
-  </programme>
-  <programme start="20261128230000 -0600" stop="20261129000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Pandemonium</title>
-  </programme>
   <programme start="20261129000000 -0600" stop="20261129020000 -0600" channel="quinceucr.cr">
     <title lang="es">Palco Preferencial: OSUCR IX Concierto. Jardines, Danza y fuego. Dedicatoria: 50 Aniversario de CICAP | 150 Aniversario de Manuel de Falla</title>
   </programme>
@@ -266,5 +178,108 @@
   </programme>
   <programme start="20261130230000 -0600" stop="20261201000000 -0600" channel="quinceucr.cr">
     <title lang="es">Música Progresiva: Magenta II Parte</title>
+  </programme>
+  <programme start="20261201000000 -0600" stop="20261201020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: La Mujer Oculta, Dirección: Michael Gordon 1950</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261201020000 -0600" stop="20261201023000 -0600" channel="quinceucr.cr">
+    <title lang="es">A puro chile: Chiles chiquitos</title>
+  </programme>
+  <programme start="20261201023000 -0600" stop="20261201030000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ombligo de la Tierra: Derechos humanos de las personas con discapacidad</title>
+  </programme>
+  <programme start="20261201030000 -0600" stop="20261201033000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Cómo te afecta? - Pasantías: trabajar sin cobrar</title>
+  </programme>
+  <programme start="20261201033000 -0600" stop="20261201040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libros al aire: La crepitante hoguera. Literatura costarricense sobre la gran guerra con Dennis Arias</title>
+  </programme>
+  <programme start="20261201040000 -0600" stop="20261201050000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Moonrise Live in the Netherlands</title>
+  </programme>
+  <programme start="20261201050000 -0600" stop="20261201060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Weite</title>
+  </programme>
+  <programme start="20261201060000 -0600" stop="20261201063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261201063000 -0600" stop="20261201070000 -0600" channel="quinceucr.cr">
+    <title lang="es">En Forma</title>
+  </programme>
+  <programme start="20261201070000 -0600" stop="20261201080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental In memoriam, Dirección: Carlos Freer 2019</title>
+  </programme>
+  <programme start="20261201080000 -0600" stop="20261201083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Café 2</title>
+  </programme>
+  <programme start="20261201083000 -0600" stop="20261201090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Nexos: Día Internacional de las Personas con Discapacidad</title>
+  </programme>
+  <programme start="20261201090000 -0600" stop="20261201093000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palabra de Mujer: : Lucha que toma las calles, un 25N 2026 en San José, Costa Rica</title>
+  </programme>
+  <programme start="20261201093000 -0600" stop="20261201100000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Quién cuida y cómo? Papás presentes: entre la obligación y la realización.</title>
+  </programme>
+  <programme start="20261201100000 -0600" stop="20261201110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: El Abedul - El árbol sagrado de la taiga</title>
+  </programme>
+  <programme start="20261201110000 -0600" stop="20261201113000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Café 2</title>
+  </programme>
+  <programme start="20261201113000 -0600" stop="20261201120000 -0600" channel="quinceucr.cr">
+    <title lang="es">En Forma</title>
+  </programme>
+  <programme start="20261201120000 -0600" stop="20261201123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20261201123000 -0600" stop="20261201130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Entrevista</title>
+  </programme>
+  <programme start="20261201130000 -0600" stop="20261201150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: La Mujer Oculta, Dirección: Michael Gordon 1950</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261201150000 -0600" stop="20261201153000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261201153000 -0600" stop="20261201160000 -0600" channel="quinceucr.cr">
+    <title lang="es">En Forma</title>
+  </programme>
+  <programme start="20261201160000 -0600" stop="20261201163000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Café 2</title>
+  </programme>
+  <programme start="20261201163000 -0600" stop="20261201170000 -0600" channel="quinceucr.cr">
+    <title lang="es">A puro chile: Chiles chiquitos</title>
+  </programme>
+  <programme start="20261201170000 -0600" stop="20261201180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: El Abedul - El árbol sagrado de la taiga</title>
+  </programme>
+  <programme start="20261201180000 -0600" stop="20261201190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental In memoriam, Dirección: Carlos Freer 2019</title>
+  </programme>
+  <programme start="20261201190000 -0600" stop="20261201193000 -0600" channel="quinceucr.cr">
+    <title lang="es">DW Noticias</title>
+  </programme>
+  <programme start="20261201193000 -0600" stop="20261201200000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ombligo de la Tierra: Derechos humanos de las personas con discapacidad</title>
+  </programme>
+  <programme start="20261201200000 -0600" stop="20261201203000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Cómo te afecta? - Pasantías: trabajar sin cobrar</title>
+  </programme>
+  <programme start="20261201203000 -0600" stop="20261201210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libros al aire: La crepitante hoguera. Literatura costarricense sobre la gran guerra con Dennis Arias</title>
+  </programme>
+  <programme start="20261201210000 -0600" stop="20261201220000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Moonrise Live in the Netherlands</title>
+  </programme>
+  <programme start="20261201220000 -0600" stop="20261201230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: El Abedul - El árbol sagrado de la taiga</title>
+  </programme>
+  <programme start="20261201230000 -0600" stop="20261202000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Weite</title>
   </programme>
 </tv>
