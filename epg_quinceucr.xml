@@ -3,106 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261203000000 -0600" stop="20261203020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Ciudad de conquista (1940, Dirección Anatole Litvak)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261203020000 -0600" stop="20261203023000 -0600" channel="quinceucr.cr">
-    <title lang="es">A puro chile: Chiles en esencia</title>
-  </programme>
-  <programme start="20261203023000 -0600" stop="20261203030000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
-  </programme>
-  <programme start="20261203030000 -0600" stop="20261203040000 -0600" channel="quinceucr.cr">
-    <title lang="es">A través del Visor: Yazmín</title>
-  </programme>
-  <programme start="20261203040000 -0600" stop="20261203050000 -0600" channel="quinceucr.cr">
-    <title lang="es">El Museo del Viento: Shel Dixon</title>
-  </programme>
-  <programme start="20261203050000 -0600" stop="20261203060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Marillion parte 2</title>
-  </programme>
-  <programme start="20261203060000 -0600" stop="20261203063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261203063000 -0600" stop="20261203070000 -0600" channel="quinceucr.cr">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261203070000 -0600" stop="20261203080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desayunos de Radio Universidad Maite Capra, Roberto Pineda y José Carlos Chinchilla</title>
-  </programme>
-  <programme start="20261203080000 -0600" stop="20261203083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Carnavales de Limón</title>
-  </programme>
-  <programme start="20261203083000 -0600" stop="20261203090000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 916</title>
-  </programme>
-  <programme start="20261203090000 -0600" stop="20261203093000 -0600" channel="quinceucr.cr">
-    <title lang="es">Especiales Quince UCR: entrevista a Francesca Albanese, relatora especial de la ONU para los territorios palestinos con Ronald Díaz y David Chavarría.</title>
-  </programme>
-  <programme start="20261203093000 -0600" stop="20261203100000 -0600" channel="quinceucr.cr">
-    <title lang="es">Conciencia: Biotecnología en microalgas con la Dra. Margarita Silva</title>
-  </programme>
-  <programme start="20261203100000 -0600" stop="20261203110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: Piedras contra el olvido</title>
-  </programme>
-  <programme start="20261203110000 -0600" stop="20261203113000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Carnavales de Limón</title>
-  </programme>
-  <programme start="20261203113000 -0600" stop="20261203120000 -0600" channel="quinceucr.cr">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261203120000 -0600" stop="20261203123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261203123000 -0600" stop="20261203130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Entrevista</title>
-  </programme>
-  <programme start="20261203130000 -0600" stop="20261203150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Ciudad de conquista (1940, Dirección Anatole Litvak)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261203150000 -0600" stop="20261203153000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261203153000 -0600" stop="20261203160000 -0600" channel="quinceucr.cr">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261203160000 -0600" stop="20261203163000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Carnavales de Limón</title>
-  </programme>
-  <programme start="20261203163000 -0600" stop="20261203170000 -0600" channel="quinceucr.cr">
-    <title lang="es">A puro chile: Chiles en esencia</title>
-  </programme>
-  <programme start="20261203170000 -0600" stop="20261203180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: Piedras contra el olvido</title>
-  </programme>
-  <programme start="20261203180000 -0600" stop="20261203190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Interferencia</title>
-  </programme>
-  <programme start="20261203190000 -0600" stop="20261203193000 -0600" channel="quinceucr.cr">
-    <title lang="es">DW Noticias</title>
-  </programme>
-  <programme start="20261203193000 -0600" stop="20261203200000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
-  </programme>
-  <programme start="20261203200000 -0600" stop="20261203210000 -0600" channel="quinceucr.cr">
-    <title lang="es">A través del Visor: Yazmín</title>
-  </programme>
-  <programme start="20261203210000 -0600" stop="20261203220000 -0600" channel="quinceucr.cr">
-    <title lang="es">El Museo del Viento: Shel Dixon</title>
-  </programme>
-  <programme start="20261203220000 -0600" stop="20261203223000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: Piedras contra el olvido</title>
-  </programme>
-  <programme start="20261203223000 -0600" stop="20261203230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Lo que somos: Somos escénicos</title>
-  </programme>
-  <programme start="20261203230000 -0600" stop="20261204000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Marillion parte 2</title>
-  </programme>
   <programme start="20261204000000 -0600" stop="20261204020000 -0600" channel="quinceucr.cr">
     <title lang="es">Por Siempre Cine: Nido de víboras (1948, dirección: Anatole Litvak)</title>
     <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
@@ -284,5 +184,98 @@
   </programme>
   <programme start="20261205230000 -0600" stop="20261206000000 -0600" channel="quinceucr.cr">
     <title lang="es">Pandemonium</title>
+  </programme>
+  <programme start="20261206000000 -0600" stop="20261206020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palco Preferencial: Danza U: "Falsa Verdad" Colectiva REM.</title>
+  </programme>
+  <programme start="20261206020000 -0600" stop="20261206040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: Mamá a la fuerza, dirección: Garson Kanin, 1939 (ciclo de clásicos de navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261206040000 -0600" stop="20261206043000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 917</title>
+  </programme>
+  <programme start="20261206043000 -0600" stop="20261206050000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 328</title>
+  </programme>
+  <programme start="20261206050000 -0600" stop="20261206060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sexo luego existo: Nido vacío</title>
+  </programme>
+  <programme start="20261206060000 -0600" stop="20261206063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de iberoamérica</title>
+  </programme>
+  <programme start="20261206063000 -0600" stop="20261206070000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 328</title>
+  </programme>
+  <programme start="20261206070000 -0600" stop="20261206073000 -0600" channel="quinceucr.cr">
+    <title lang="es">La banda de Andy: Episodio 12</title>
+  </programme>
+  <programme start="20261206073000 -0600" stop="20261206080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Cuentacuentos: Episodios 16 - 17 - 18 - 19</title>
+  </programme>
+  <programme start="20261206080000 -0600" stop="20261206100000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: Todos eran mis hijos, 1948, Dirección: Irving Reis (Ciclo de Burt Lankaster)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261206100000 -0600" stop="20261206103000 -0600" channel="quinceucr.cr">
+    <title lang="es">Fuerza Latina</title>
+  </programme>
+  <programme start="20261206103000 -0600" stop="20261206110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Q -Deportes: Daniela Blandón</title>
+  </programme>
+  <programme start="20261206110000 -0600" stop="20261206120000 -0600" channel="quinceucr.cr">
+    <title lang="es">Una Mirada: Habilidades para el trabajo</title>
+  </programme>
+  <programme start="20261206120000 -0600" stop="20261206123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palabra de Mujer: : Lucha que toma las calles, un 25N 2026 en San José, Costa Rica</title>
+  </programme>
+  <programme start="20261206123000 -0600" stop="20261206130000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Quién cuida y cómo? Papás presentes: entre la obligación y la realización.</title>
+  </programme>
+  <programme start="20261206130000 -0600" stop="20261206140000 -0600" channel="quinceucr.cr">
+    <title lang="es">A través del Visor: Yazmín</title>
+  </programme>
+  <programme start="20261206140000 -0600" stop="20261206143000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
+  </programme>
+  <programme start="20261206143000 -0600" stop="20261206150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Nexos: Día Internacional de las Personas con Discapacidad</title>
+  </programme>
+  <programme start="20261206150000 -0600" stop="20261206170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palco Preferencial: Danza U: "Falsa Verdad" Colectiva REM.</title>
+  </programme>
+  <programme start="20261206170000 -0600" stop="20261206173000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Cómo te afecta? - Pasantías: trabajar sin cobrar</title>
+  </programme>
+  <programme start="20261206173000 -0600" stop="20261206180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libros al aire: La crepitante hoguera. Literatura costarricense sobre la gran guerra con Dennis Arias</title>
+  </programme>
+  <programme start="20261206180000 -0600" stop="20261206183000 -0600" channel="quinceucr.cr">
+    <title lang="es">Economía y Sociedad: Premio Nobel economía 2026 con Édgar Robles Cordero</title>
+  </programme>
+  <programme start="20261206183000 -0600" stop="20261206190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Especiales Quince UCR: entrevista a Francesca Albanese, relatora especial de la ONU para los territorios palestinos con Ronald Díaz y David Chavarría.</title>
+  </programme>
+  <programme start="20261206190000 -0600" stop="20261206193000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ombligo de la Tierra: Derechos humanos de las personas con discapacidad</title>
+  </programme>
+  <programme start="20261206193000 -0600" stop="20261206200000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 916</title>
+  </programme>
+  <programme start="20261206200000 -0600" stop="20261206203000 -0600" channel="quinceucr.cr">
+    <title lang="es">Q -Deportes: Daniela Blandón</title>
+  </programme>
+  <programme start="20261206203000 -0600" stop="20261206210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Conciencia: Biotecnología en microalgas con la Dra. Margarita Silva</title>
+  </programme>
+  <programme start="20261206210000 -0600" stop="20261206230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: Mamá a la fuerza, dirección: Garson Kanin, 1939 (ciclo de clásicos de navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261206230000 -0600" stop="20261206233000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sexo luego existo: Nido vacío</title>
   </programme>
 </tv>
