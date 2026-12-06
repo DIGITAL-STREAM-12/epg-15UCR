@@ -3,94 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261205000000 -0600" stop="20261205020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: Todos eran mis hijos, 1948, Dirección: Irving Reis (Ciclo de Burt Lankaster)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261205020000 -0600" stop="20261205040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: Danza U: "Falsa Verdad" Colectiva REM.</title>
-  </programme>
-  <programme start="20261205040000 -0600" stop="20261205050000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Moonrise Live in the Netherlands</title>
-  </programme>
-  <programme start="20261205050000 -0600" stop="20261205060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Pandemonium</title>
-  </programme>
-  <programme start="20261205060000 -0600" stop="20261205063000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano</title>
-  </programme>
-  <programme start="20261205063000 -0600" stop="20261205070000 -0600" channel="quinceucr.cr">
-    <title lang="es">Euromaxx</title>
-  </programme>
-  <programme start="20261205070000 -0600" stop="20261205073000 -0600" channel="quinceucr.cr">
-    <title lang="es">Panda Chino: Episodio 30</title>
-  </programme>
-  <programme start="20261205073000 -0600" stop="20261205080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Clubes son Amores: Sportivo Albarellos Football Club</title>
-  </programme>
-  <programme start="20261205080000 -0600" stop="20261205083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Así me fue: Celaya</title>
-  </programme>
-  <programme start="20261205083000 -0600" stop="20261205090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Economía y Sociedad: Premio Nobel economía 2026 con Édgar Robles Cordero</title>
-  </programme>
-  <programme start="20261205090000 -0600" stop="20261205100000 -0600" channel="quinceucr.cr">
-    <title lang="es">Una Mirada: Habilidades para el trabajo</title>
-  </programme>
-  <programme start="20261205100000 -0600" stop="20261205103000 -0600" channel="quinceucr.cr">
-    <title lang="es">Fuerza Latina</title>
-  </programme>
-  <programme start="20261205103000 -0600" stop="20261205110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Euromaxx</title>
-  </programme>
-  <programme start="20261205110000 -0600" stop="20261205113000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 917</title>
-  </programme>
-  <programme start="20261205113000 -0600" stop="20261205120000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 328</title>
-  </programme>
-  <programme start="20261205120000 -0600" stop="20261205123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261205123000 -0600" stop="20261205130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Reporta</title>
-  </programme>
-  <programme start="20261205130000 -0600" stop="20261205133000 -0600" channel="quinceucr.cr">
-    <title lang="es">Q -Deportes: Daniela Blandón</title>
-  </programme>
-  <programme start="20261205133000 -0600" stop="20261205140000 -0600" channel="quinceucr.cr">
-    <title lang="es">Así me fue: Celaya</title>
-  </programme>
-  <programme start="20261205140000 -0600" stop="20261205150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Tocando base: Episodio 1</title>
-  </programme>
-  <programme start="20261205150000 -0600" stop="20261205170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: Todos eran mis hijos, 1948, Dirección: Irving Reis (Ciclo de Burt Lankaster)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261205170000 -0600" stop="20261205173000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 917</title>
-  </programme>
-  <programme start="20261205173000 -0600" stop="20261205180000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 328</title>
-  </programme>
-  <programme start="20261205180000 -0600" stop="20261205190000 -0600" channel="quinceucr.cr">
-    <title lang="es">El Museo del Viento: Shel Dixon</title>
-  </programme>
-  <programme start="20261205190000 -0600" stop="20261205200000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sexo luego existo: Nido vacío</title>
-  </programme>
-  <programme start="20261205200000 -0600" stop="20261205220000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: Danza U: "Falsa Verdad" Colectiva REM.</title>
-  </programme>
-  <programme start="20261205220000 -0600" stop="20261205230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Moonrise Live in the Netherlands</title>
-  </programme>
-  <programme start="20261205230000 -0600" stop="20261206000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Pandemonium</title>
-  </programme>
   <programme start="20261206000000 -0600" stop="20261206020000 -0600" channel="quinceucr.cr">
     <title lang="es">Palco Preferencial: Danza U: "Falsa Verdad" Colectiva REM.</title>
   </programme>
@@ -263,5 +175,108 @@
   </programme>
   <programme start="20261207230000 -0600" stop="20261208000000 -0600" channel="quinceucr.cr">
     <title lang="es">Música Progresiva: The best 2 days + día 1</title>
+  </programme>
+  <programme start="20261208000000 -0600" stop="20261208020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Las chicas de San Frediano (1955, Director Valerio Zurlini)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261208020000 -0600" stop="20261208023000 -0600" channel="quinceucr.cr">
+    <title lang="es">A puro chile: El chile en pie</title>
+  </programme>
+  <programme start="20261208023000 -0600" stop="20261208030000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ombligo de la Tierra: Literatura Zapoteca</title>
+  </programme>
+  <programme start="20261208030000 -0600" stop="20261208033000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Cómo te afecta? - WhatsApp ¿fuente de conflicto y desinformación?</title>
+  </programme>
+  <programme start="20261208033000 -0600" stop="20261208040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libros al aire: Entrecuerpos, con Isabel Román</title>
+  </programme>
+  <programme start="20261208040000 -0600" stop="20261208050000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Frank Zappa: Cheaper than cheep Parte 1 - Película para televisión inédita, que había permanecido archivada durante 50 años</title>
+  </programme>
+  <programme start="20261208050000 -0600" stop="20261208060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: The best 2 days + día 2</title>
+  </programme>
+  <programme start="20261208060000 -0600" stop="20261208063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261208063000 -0600" stop="20261208070000 -0600" channel="quinceucr.cr">
+    <title lang="es">En Forma</title>
+  </programme>
+  <programme start="20261208070000 -0600" stop="20261208080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desayunos de Radio Universidad con Any Pérez y Djenane Villanueva / Eva Carazo y Vilma Leandro</title>
+  </programme>
+  <programme start="20261208080000 -0600" stop="20261208083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ferrocarril al Atlántico 1</title>
+  </programme>
+  <programme start="20261208083000 -0600" stop="20261208090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Nexos: Brechas en el acceso al trabajo para personas con discapacidad se agrandan en el país.</title>
+  </programme>
+  <programme start="20261208090000 -0600" stop="20261208093000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palabra de Mujer: Mujeres en el agro. Desafiar la producción agroalimentaria como territorio masculino en el pueblo mexica Nachig, en la voz de Odalys.</title>
+  </programme>
+  <programme start="20261208093000 -0600" stop="20261208100000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Quién cuida y cómo? Papás presentes: entre la obligación y la realización.</title>
+  </programme>
+  <programme start="20261208100000 -0600" stop="20261208110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Alí y el sonido del balón</title>
+  </programme>
+  <programme start="20261208110000 -0600" stop="20261208113000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ferrocarril al Atlántico 1</title>
+  </programme>
+  <programme start="20261208113000 -0600" stop="20261208120000 -0600" channel="quinceucr.cr">
+    <title lang="es">En Forma</title>
+  </programme>
+  <programme start="20261208120000 -0600" stop="20261208123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20261208123000 -0600" stop="20261208130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Entrevista</title>
+  </programme>
+  <programme start="20261208130000 -0600" stop="20261208150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Las chicas de San Frediano (1955, Director Valerio Zurlini)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261208150000 -0600" stop="20261208153000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261208153000 -0600" stop="20261208160000 -0600" channel="quinceucr.cr">
+    <title lang="es">En Forma</title>
+  </programme>
+  <programme start="20261208160000 -0600" stop="20261208163000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ferrocarril al Atlántico 1</title>
+  </programme>
+  <programme start="20261208163000 -0600" stop="20261208170000 -0600" channel="quinceucr.cr">
+    <title lang="es">A puro chile: El chile en pie</title>
+  </programme>
+  <programme start="20261208170000 -0600" stop="20261208180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Alí y el sonido del balón</title>
+  </programme>
+  <programme start="20261208180000 -0600" stop="20261208190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Interferencia</title>
+  </programme>
+  <programme start="20261208190000 -0600" stop="20261208193000 -0600" channel="quinceucr.cr">
+    <title lang="es">DW Noticias</title>
+  </programme>
+  <programme start="20261208193000 -0600" stop="20261208200000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ombligo de la Tierra: Literatura Zapoteca</title>
+  </programme>
+  <programme start="20261208200000 -0600" stop="20261208203000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Cómo te afecta? - WhatsApp ¿fuente de conflicto y desinformación?</title>
+  </programme>
+  <programme start="20261208203000 -0600" stop="20261208210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libros al aire: Entrecuerpos, con Isabel Román</title>
+  </programme>
+  <programme start="20261208210000 -0600" stop="20261208220000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Frank Zappa: Cheaper than cheep Parte 1 - Película para televisión inédita, que había permanecido archivada durante 50 años</title>
+  </programme>
+  <programme start="20261208220000 -0600" stop="20261208230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Alí y el sonido del balón</title>
+  </programme>
+  <programme start="20261208230000 -0600" stop="20261209000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: The best 2 days + día 2</title>
   </programme>
 </tv>
