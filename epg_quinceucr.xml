@@ -3,99 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261206000000 -0600" stop="20261206020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: Danza U: "Falsa Verdad" Colectiva REM.</title>
-  </programme>
-  <programme start="20261206020000 -0600" stop="20261206040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: Mamá a la fuerza, dirección: Garson Kanin, 1939 (ciclo de clásicos de navidad)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261206040000 -0600" stop="20261206043000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 917</title>
-  </programme>
-  <programme start="20261206043000 -0600" stop="20261206050000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 328</title>
-  </programme>
-  <programme start="20261206050000 -0600" stop="20261206060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sexo luego existo: Nido vacío</title>
-  </programme>
-  <programme start="20261206060000 -0600" stop="20261206063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de iberoamérica</title>
-  </programme>
-  <programme start="20261206063000 -0600" stop="20261206070000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 328</title>
-  </programme>
-  <programme start="20261206070000 -0600" stop="20261206073000 -0600" channel="quinceucr.cr">
-    <title lang="es">La banda de Andy: Episodio 12</title>
-  </programme>
-  <programme start="20261206073000 -0600" stop="20261206080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Cuentacuentos: Episodios 16 - 17 - 18 - 19</title>
-  </programme>
-  <programme start="20261206080000 -0600" stop="20261206100000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: Todos eran mis hijos, 1948, Dirección: Irving Reis (Ciclo de Burt Lankaster)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261206100000 -0600" stop="20261206103000 -0600" channel="quinceucr.cr">
-    <title lang="es">Fuerza Latina</title>
-  </programme>
-  <programme start="20261206103000 -0600" stop="20261206110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Q -Deportes: Daniela Blandón</title>
-  </programme>
-  <programme start="20261206110000 -0600" stop="20261206120000 -0600" channel="quinceucr.cr">
-    <title lang="es">Una Mirada: Habilidades para el trabajo</title>
-  </programme>
-  <programme start="20261206120000 -0600" stop="20261206123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palabra de Mujer: : Lucha que toma las calles, un 25N 2026 en San José, Costa Rica</title>
-  </programme>
-  <programme start="20261206123000 -0600" stop="20261206130000 -0600" channel="quinceucr.cr">
-    <title lang="es">¿Quién cuida y cómo? Papás presentes: entre la obligación y la realización.</title>
-  </programme>
-  <programme start="20261206130000 -0600" stop="20261206140000 -0600" channel="quinceucr.cr">
-    <title lang="es">A través del Visor: Yazmín</title>
-  </programme>
-  <programme start="20261206140000 -0600" stop="20261206143000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
-  </programme>
-  <programme start="20261206143000 -0600" stop="20261206150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Nexos: Día Internacional de las Personas con Discapacidad</title>
-  </programme>
-  <programme start="20261206150000 -0600" stop="20261206170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: Danza U: "Falsa Verdad" Colectiva REM.</title>
-  </programme>
-  <programme start="20261206170000 -0600" stop="20261206173000 -0600" channel="quinceucr.cr">
-    <title lang="es">¿Cómo te afecta? - Pasantías: trabajar sin cobrar</title>
-  </programme>
-  <programme start="20261206173000 -0600" stop="20261206180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libros al aire: La crepitante hoguera. Literatura costarricense sobre la gran guerra con Dennis Arias</title>
-  </programme>
-  <programme start="20261206180000 -0600" stop="20261206183000 -0600" channel="quinceucr.cr">
-    <title lang="es">Economía y Sociedad: Premio Nobel economía 2026 con Édgar Robles Cordero</title>
-  </programme>
-  <programme start="20261206183000 -0600" stop="20261206190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Especiales Quince UCR: entrevista a Francesca Albanese, relatora especial de la ONU para los territorios palestinos con Ronald Díaz y David Chavarría.</title>
-  </programme>
-  <programme start="20261206190000 -0600" stop="20261206193000 -0600" channel="quinceucr.cr">
-    <title lang="es">Ombligo de la Tierra: Derechos humanos de las personas con discapacidad</title>
-  </programme>
-  <programme start="20261206193000 -0600" stop="20261206200000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 916</title>
-  </programme>
-  <programme start="20261206200000 -0600" stop="20261206203000 -0600" channel="quinceucr.cr">
-    <title lang="es">Q -Deportes: Daniela Blandón</title>
-  </programme>
-  <programme start="20261206203000 -0600" stop="20261206210000 -0600" channel="quinceucr.cr">
-    <title lang="es">Conciencia: Biotecnología en microalgas con la Dra. Margarita Silva</title>
-  </programme>
-  <programme start="20261206210000 -0600" stop="20261206230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: Mamá a la fuerza, dirección: Garson Kanin, 1939 (ciclo de clásicos de navidad)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261206230000 -0600" stop="20261206233000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sexo luego existo: Nido vacío</title>
-  </programme>
   <programme start="20261207060000 -0600" stop="20261207063000 -0600" channel="quinceucr.cr">
     <title lang="es">Imágenes de Iberoamérica</title>
   </programme>
@@ -278,5 +185,111 @@
   </programme>
   <programme start="20261208230000 -0600" stop="20261209000000 -0600" channel="quinceucr.cr">
     <title lang="es">Música Progresiva: The best 2 days + día 2</title>
+  </programme>
+  <programme start="20261209000000 -0600" stop="20261209020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Verano violento (1959 Dirección Valerio Zurlini)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261209020000 -0600" stop="20261209023000 -0600" channel="quinceucr.cr">
+    <title lang="es">A puro chile: El chile se pinta solo</title>
+  </programme>
+  <programme start="20261209023000 -0600" stop="20261209030000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 918</title>
+  </programme>
+  <programme start="20261209030000 -0600" stop="20261209033000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿A qué jugamos? - Juegos de mesa clásicos y modernos</title>
+  </programme>
+  <programme start="20261209033000 -0600" stop="20261209040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Conciencia: Transformación en la Zona Sur con Luis Durán y Lucía Riba</title>
+  </programme>
+  <programme start="20261209040000 -0600" stop="20261209050000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sexo luego existo: Basta un clic</title>
+  </programme>
+  <programme start="20261209050000 -0600" stop="20261209053000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: The best 2 days + día 3</title>
+  </programme>
+  <programme start="20261209053000 -0600" stop="20261209060000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿A qué jugamos? - Juegos de mesa clásicos y modernos</title>
+  </programme>
+  <programme start="20261209060000 -0600" stop="20261209063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261209063000 -0600" stop="20261209070000 -0600" channel="quinceucr.cr">
+    <title lang="es">GlobalES</title>
+  </programme>
+  <programme start="20261209070000 -0600" stop="20261209080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desayunos de Radio Universidad Argentina Artavia y Gustavo Araya</title>
+  </programme>
+  <programme start="20261209080000 -0600" stop="20261209083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ferrocarril al Atlántico 2</title>
+  </programme>
+  <programme start="20261209083000 -0600" stop="20261209090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ombligo de la Tierra: Literatura Zapoteca</title>
+  </programme>
+  <programme start="20261209090000 -0600" stop="20261209093000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Cómo te afecta? - WhatsApp ¿fuente de conflicto y desinformación?</title>
+  </programme>
+  <programme start="20261209093000 -0600" stop="20261209100000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libros al aire: Entrecuerpos, con Isabel Román</title>
+  </programme>
+  <programme start="20261209100000 -0600" stop="20261209110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Canadá - El regreso de los pies negros</title>
+  </programme>
+  <programme start="20261209110000 -0600" stop="20261209113000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ferrocarril al Atlántico 2</title>
+  </programme>
+  <programme start="20261209113000 -0600" stop="20261209120000 -0600" channel="quinceucr.cr">
+    <title lang="es">GlobalES</title>
+  </programme>
+  <programme start="20261209120000 -0600" stop="20261209123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20261209123000 -0600" stop="20261209130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: El África de Lumumba</title>
+  </programme>
+  <programme start="20261209130000 -0600" stop="20261209150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Verano violento (1959 Dirección Valerio Zurlini)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="quinceucr.cr">
+    <title lang="es">GlobalES</title>
+  </programme>
+  <programme start="20261209160000 -0600" stop="20261209163000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ferrocarril al Atlántico 2</title>
+  </programme>
+  <programme start="20261209163000 -0600" stop="20261209170000 -0600" channel="quinceucr.cr">
+    <title lang="es">A puro chile: El chile se pinta solo</title>
+  </programme>
+  <programme start="20261209170000 -0600" stop="20261209180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Canadá - El regreso de los pies negros</title>
+  </programme>
+  <programme start="20261209180000 -0600" stop="20261209190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Interferencia</title>
+  </programme>
+  <programme start="20261209190000 -0600" stop="20261209193000 -0600" channel="quinceucr.cr">
+    <title lang="es">DW Noticias</title>
+  </programme>
+  <programme start="20261209193000 -0600" stop="20261209200000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 918</title>
+  </programme>
+  <programme start="20261209200000 -0600" stop="20261209203000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿A qué jugamos? - Juegos de mesa clásicos y modernos</title>
+  </programme>
+  <programme start="20261209203000 -0600" stop="20261209210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Conciencia: Transformación en la Zona Sur con Luis Durán y Lucía Riba</title>
+  </programme>
+  <programme start="20261209210000 -0600" stop="20261209220000 -0600" channel="quinceucr.cr">
+    <title lang="es">Tocando base: Episodio 2</title>
+  </programme>
+  <programme start="20261209220000 -0600" stop="20261209230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Canadá - El regreso de los pies negros</title>
+  </programme>
+  <programme start="20261209230000 -0600" stop="20261210000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: The best 2 days + día 3</title>
   </programme>
 </tv>
