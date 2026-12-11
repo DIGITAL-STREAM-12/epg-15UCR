@@ -3,106 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261210000000 -0600" stop="20261210020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: La chica de la maleta (1961 Dirección Valerio Zurlini)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261210020000 -0600" stop="20261210023000 -0600" channel="quinceucr.cr">
-    <title lang="es">A puro chile: el chile modificado</title>
-  </programme>
-  <programme start="20261210023000 -0600" stop="20261210030000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
-  </programme>
-  <programme start="20261210030000 -0600" stop="20261210040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Secretos a la carta: Ventresca</title>
-  </programme>
-  <programme start="20261210040000 -0600" stop="20261210050000 -0600" channel="quinceucr.cr">
-    <title lang="es">El Museo del Viento: José Duarte</title>
-  </programme>
-  <programme start="20261210050000 -0600" stop="20261210060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Symphony X Bloodstock</title>
-  </programme>
-  <programme start="20261210060000 -0600" stop="20261210063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261210063000 -0600" stop="20261210070000 -0600" channel="quinceucr.cr">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261210070000 -0600" stop="20261210080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desayunos de Radio Universidad Maite Capra, Roberto Pineda y José Carlos Chinchilla</title>
-  </programme>
-  <programme start="20261210080000 -0600" stop="20261210083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Postres tradicionales</title>
-  </programme>
-  <programme start="20261210083000 -0600" stop="20261210090000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 918</title>
-  </programme>
-  <programme start="20261210090000 -0600" stop="20261210093000 -0600" channel="quinceucr.cr">
-    <title lang="es">¿A qué jugamos? - Juegos de mesa clásicos y modernos</title>
-  </programme>
-  <programme start="20261210093000 -0600" stop="20261210100000 -0600" channel="quinceucr.cr">
-    <title lang="es">Conciencia: Transformación en la Zona Sur con Luis Durán y Lucía Riba</title>
-  </programme>
-  <programme start="20261210100000 -0600" stop="20261210110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: ¿Castigos sin rejas? - Alternativas mas eficaces que la prisión</title>
-  </programme>
-  <programme start="20261210110000 -0600" stop="20261210113000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Postres tradicionales</title>
-  </programme>
-  <programme start="20261210113000 -0600" stop="20261210120000 -0600" channel="quinceucr.cr">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261210120000 -0600" stop="20261210123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261210123000 -0600" stop="20261210130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Entrevista</title>
-  </programme>
-  <programme start="20261210130000 -0600" stop="20261210150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: La chica de la maleta (1961 Dirección Valerio Zurlini)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261210150000 -0600" stop="20261210153000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261210153000 -0600" stop="20261210160000 -0600" channel="quinceucr.cr">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261210160000 -0600" stop="20261210163000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Postres tradicionales</title>
-  </programme>
-  <programme start="20261210163000 -0600" stop="20261210170000 -0600" channel="quinceucr.cr">
-    <title lang="es">A puro chile: el chile modificado</title>
-  </programme>
-  <programme start="20261210170000 -0600" stop="20261210180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: ¿Castigos sin rejas? - Alternativas mas eficaces que la prisión</title>
-  </programme>
-  <programme start="20261210180000 -0600" stop="20261210190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Interferencia</title>
-  </programme>
-  <programme start="20261210190000 -0600" stop="20261210193000 -0600" channel="quinceucr.cr">
-    <title lang="es">DW Noticias</title>
-  </programme>
-  <programme start="20261210193000 -0600" stop="20261210200000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
-  </programme>
-  <programme start="20261210200000 -0600" stop="20261210210000 -0600" channel="quinceucr.cr">
-    <title lang="es">Secretos a la carta: Ventresca</title>
-  </programme>
-  <programme start="20261210210000 -0600" stop="20261210220000 -0600" channel="quinceucr.cr">
-    <title lang="es">El Museo del Viento: José Duarte</title>
-  </programme>
-  <programme start="20261210220000 -0600" stop="20261210223000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: ¿Castigos sin rejas? - Alternativas mas eficaces que la prisión</title>
-  </programme>
-  <programme start="20261210223000 -0600" stop="20261210230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Lo que somos: Somos escénicos</title>
-  </programme>
-  <programme start="20261210230000 -0600" stop="20261211000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Symphony X Bloodstock</title>
-  </programme>
   <programme start="20261211000000 -0600" stop="20261211020000 -0600" channel="quinceucr.cr">
     <title lang="es">Por Siempre Cine: Las mujeres de los soldados (1965 Dirección Valerio Zurlini)</title>
     <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
@@ -284,5 +184,98 @@
   </programme>
   <programme start="20261212230000 -0600" stop="20261213000000 -0600" channel="quinceucr.cr">
     <title lang="es">Pandemonium</title>
+  </programme>
+  <programme start="20261213000000 -0600" stop="20261213020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palco Preferencial: OSUCR X Concierto. Catedral del sonido</title>
+  </programme>
+  <programme start="20261213020000 -0600" stop="20261213040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: El hombre que vino a cenar, dirección: William Keighley, 1942 (ciclo de clásicos de navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261213040000 -0600" stop="20261213043000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 919</title>
+  </programme>
+  <programme start="20261213043000 -0600" stop="20261213050000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 329</title>
+  </programme>
+  <programme start="20261213050000 -0600" stop="20261213060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sexo luego existo: Basta un clic</title>
+  </programme>
+  <programme start="20261213060000 -0600" stop="20261213063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de iberoamérica</title>
+  </programme>
+  <programme start="20261213063000 -0600" stop="20261213070000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 329</title>
+  </programme>
+  <programme start="20261213070000 -0600" stop="20261213073000 -0600" channel="quinceucr.cr">
+    <title lang="es">El taller de Papo: ¿de donde vienen las hadas?</title>
+  </programme>
+  <programme start="20261213073000 -0600" stop="20261213080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Cuentacuentos: Episodios 20 - 21 - 22 - 23</title>
+  </programme>
+  <programme start="20261213080000 -0600" stop="20261213100000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: Mamá a la fuerza, dirección: Garson Kanin, 1939 (ciclo de clásicos de navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261213100000 -0600" stop="20261213103000 -0600" channel="quinceucr.cr">
+    <title lang="es">Fuerza Latina</title>
+  </programme>
+  <programme start="20261213103000 -0600" stop="20261213110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Q -Deportes: Valeria Rodríguez</title>
+  </programme>
+  <programme start="20261213110000 -0600" stop="20261213120000 -0600" channel="quinceucr.cr">
+    <title lang="es">Una Mirada: a presencia histórica de los Afrodescendientes en CR</title>
+  </programme>
+  <programme start="20261213120000 -0600" stop="20261213123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palabra de Mujer: Mujeres en el agro. Desafiar la producción agroalimentaria como territorio masculino en el pueblo mexica Nachig, en la voz de Odalys.</title>
+  </programme>
+  <programme start="20261213123000 -0600" stop="20261213130000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Quién cuida y cómo? Papás presentes: entre la obligación y la realización.</title>
+  </programme>
+  <programme start="20261213130000 -0600" stop="20261213140000 -0600" channel="quinceucr.cr">
+    <title lang="es">Secretos a la carta: Ventresca</title>
+  </programme>
+  <programme start="20261213140000 -0600" stop="20261213143000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
+  </programme>
+  <programme start="20261213143000 -0600" stop="20261213150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Nexos: Brechas en el acceso al trabajo para personas con discapacidad se agrandan en el país.</title>
+  </programme>
+  <programme start="20261213150000 -0600" stop="20261213170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palco Preferencial: OSUCR X Concierto. Catedral del sonido</title>
+  </programme>
+  <programme start="20261213170000 -0600" stop="20261213173000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Cómo te afecta? - WhatsApp ¿fuente de conflicto y desinformación?</title>
+  </programme>
+  <programme start="20261213173000 -0600" stop="20261213180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libros al aire: Entrecuerpos, con Isabel Román</title>
+  </programme>
+  <programme start="20261213180000 -0600" stop="20261213183000 -0600" channel="quinceucr.cr">
+    <title lang="es">Economía y Sociedad: Don Manuel Rojas, artista. Con Manuel Rojas Bolaños y Ilka Treminio Sánchez</title>
+  </programme>
+  <programme start="20261213183000 -0600" stop="20261213190000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿A qué jugamos? - Juegos de mesa clásicos y modernos</title>
+  </programme>
+  <programme start="20261213190000 -0600" stop="20261213193000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ombligo de la Tierra: Literatura Zapoteca</title>
+  </programme>
+  <programme start="20261213193000 -0600" stop="20261213200000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 918</title>
+  </programme>
+  <programme start="20261213200000 -0600" stop="20261213203000 -0600" channel="quinceucr.cr">
+    <title lang="es">Q -Deportes: Valeria Rodríguez</title>
+  </programme>
+  <programme start="20261213203000 -0600" stop="20261213210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Conciencia: Transformación en la Zona Sur con Luis Durán y Lucía Riba</title>
+  </programme>
+  <programme start="20261213210000 -0600" stop="20261213230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: El hombre que vino a cenar, dirección: William Keighley, 1942 (ciclo de clásicos de navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261213230000 -0600" stop="20261213233000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sexo luego existo: Basta un clic</title>
   </programme>
 </tv>
