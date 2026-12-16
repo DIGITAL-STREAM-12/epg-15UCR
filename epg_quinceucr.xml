@@ -3,109 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261215000000 -0600" stop="20261215020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Niebla en el alma (1952, Dirección Roy Ward Baker)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261215020000 -0600" stop="20261215023000 -0600" channel="quinceucr.cr">
-    <title lang="es">Ciencia de la música: Episodios 3 y 4</title>
-  </programme>
-  <programme start="20261215023000 -0600" stop="20261215030000 -0600" channel="quinceucr.cr">
-    <title lang="es">Ombligo de la Tierra: Feminismo, migración y masculinidades</title>
-  </programme>
-  <programme start="20261215030000 -0600" stop="20261215033000 -0600" channel="quinceucr.cr">
-    <title lang="es">¿Cómo te afecta? - ¿Está en crisis el formato de los influencers?</title>
-  </programme>
-  <programme start="20261215033000 -0600" stop="20261215040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libros al aire: La sociedad del bienestar: Historia de la "izquierda democrática" costarricense (1948-1978) con David Díaz.</title>
-  </programme>
-  <programme start="20261215040000 -0600" stop="20261215050000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Frank Zappa: Cheaper than cheep Parte 2, grabada en el año 1974 en la sala de ensayos de Zappa en Los Ángeles.</title>
-  </programme>
-  <programme start="20261215050000 -0600" stop="20261215060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Tesseract</title>
-  </programme>
-  <programme start="20261215060000 -0600" stop="20261215063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261215063000 -0600" stop="20261215070000 -0600" channel="quinceucr.cr">
-    <title lang="es">En Forma</title>
-  </programme>
-  <programme start="20261215070000 -0600" stop="20261215080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desayunos de Radio Universidad con Any Pérez y Djenane Villanueva / Eva Carazo y Vilma Leandro</title>
-  </programme>
-  <programme start="20261215080000 -0600" stop="20261215083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Apicultores</title>
-  </programme>
-  <programme start="20261215083000 -0600" stop="20261215090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Nexos: Costa Rica le da la espalda a los cuidados paliativos</title>
-  </programme>
-  <programme start="20261215090000 -0600" stop="20261215093000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palabra de Mujer: Mujeres en el agro. La búsqueda de sistemas de producción agrícola sostenibles para pequeñas productoras, en la voz de Ada</title>
-  </programme>
-  <programme start="20261215093000 -0600" stop="20261215100000 -0600" channel="quinceucr.cr">
-    <title lang="es">¿Quién cuida y cómo? Cambiando las políticas y leyes para darle lugar a los cuidados</title>
-  </programme>
-  <programme start="20261215100000 -0600" stop="20261215110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: Dinero para mamá en Zimbabue</title>
-  </programme>
-  <programme start="20261215110000 -0600" stop="20261215113000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Apicultores</title>
-  </programme>
-  <programme start="20261215113000 -0600" stop="20261215120000 -0600" channel="quinceucr.cr">
-    <title lang="es">En Forma</title>
-  </programme>
-  <programme start="20261215120000 -0600" stop="20261215123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261215123000 -0600" stop="20261215130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Entrevista</title>
-  </programme>
-  <programme start="20261215130000 -0600" stop="20261215150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Niebla en el alma (1952, Dirección Roy Ward Baker)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261215150000 -0600" stop="20261215153000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261215153000 -0600" stop="20261215160000 -0600" channel="quinceucr.cr">
-    <title lang="es">En Forma</title>
-  </programme>
-  <programme start="20261215160000 -0600" stop="20261215163000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Apicultores</title>
-  </programme>
-  <programme start="20261215163000 -0600" stop="20261215170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Ciencia de la música: Episodios 3 y 4</title>
-  </programme>
-  <programme start="20261215170000 -0600" stop="20261215180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: Dinero para mamá en Zimbabue</title>
-  </programme>
-  <programme start="20261215180000 -0600" stop="20261215190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Interferencia</title>
-  </programme>
-  <programme start="20261215190000 -0600" stop="20261215193000 -0600" channel="quinceucr.cr">
-    <title lang="es">DW Noticias</title>
-  </programme>
-  <programme start="20261215193000 -0600" stop="20261215200000 -0600" channel="quinceucr.cr">
-    <title lang="es">Ombligo de la Tierra: Feminismo, migración y masculinidades</title>
-  </programme>
-  <programme start="20261215200000 -0600" stop="20261215203000 -0600" channel="quinceucr.cr">
-    <title lang="es">¿Cómo te afecta? - ¿Está en crisis el formato de los influencers?</title>
-  </programme>
-  <programme start="20261215203000 -0600" stop="20261215210000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libros al aire: La sociedad del bienestar: Historia de la "izquierda democrática" costarricense (1948-1978) con David Díaz.</title>
-  </programme>
-  <programme start="20261215210000 -0600" stop="20261215220000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Frank Zappa: Cheaper than cheep Parte 2, grabada en el año 1974 en la sala de ensayos de Zappa en Los Ángeles.</title>
-  </programme>
-  <programme start="20261215220000 -0600" stop="20261215230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: Dinero para mamá en Zimbabue</title>
-  </programme>
-  <programme start="20261215230000 -0600" stop="20261216000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Tesseract</title>
-  </programme>
   <programme start="20261216000000 -0600" stop="20261216020000 -0600" channel="quinceucr.cr">
     <title lang="es">Por Siempre Cine: Me siento rejuvenecer (1952, Dirección Howard Hawks)</title>
     <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
@@ -308,5 +205,99 @@
   </programme>
   <programme start="20261217230000 -0600" stop="20261218000000 -0600" channel="quinceucr.cr">
     <title lang="es">Música Progresiva: Circus Maximus</title>
+  </programme>
+  <programme start="20261218000000 -0600" stop="20261218020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Encuentro en la noche (1952, Dir. Fritz Lang)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261218020000 -0600" stop="20261218023000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ciencia de la música: Episodios 9 y 10</title>
+  </programme>
+  <programme start="20261218023000 -0600" stop="20261218030000 -0600" channel="quinceucr.cr">
+    <title lang="es">Economía y Sociedad: Mejor IPC, con Alejandro Urbina Gutiérrez</title>
+  </programme>
+  <programme start="20261218030000 -0600" stop="20261218040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Una Mirada: 45 aniversario Compañía de Danza UNA</title>
+  </programme>
+  <programme start="20261218040000 -0600" stop="20261218050000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sexo luego existo: Poliamor - Amar a más de uno</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Dire Straits</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218063000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: La lista de Erick</title>
+  </programme>
+  <programme start="20261218063000 -0600" stop="20261218070000 -0600" channel="quinceucr.cr">
+    <title lang="es">RPM Revoluciones por minuto</title>
+  </programme>
+  <programme start="20261218070000 -0600" stop="20261218080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desayunos de Radio Universidad con Constantino Urcuyo</title>
+  </programme>
+  <programme start="20261218080000 -0600" stop="20261218083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ladrilleros</title>
+  </programme>
+  <programme start="20261218083000 -0600" stop="20261218090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
+  </programme>
+  <programme start="20261218090000 -0600" stop="20261218100000 -0600" channel="quinceucr.cr">
+    <title lang="es">Secretos a la carta: Cascone, Fetuccine</title>
+  </programme>
+  <programme start="20261218100000 -0600" stop="20261218110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: El cuerpo y el deseo - ¿Cómo podemos influir en nuestra excitación?</title>
+  </programme>
+  <programme start="20261218110000 -0600" stop="20261218113000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ladrilleros</title>
+  </programme>
+  <programme start="20261218113000 -0600" stop="20261218120000 -0600" channel="quinceucr.cr">
+    <title lang="es">RPM Revoluciones por minuto</title>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20261218123000 -0600" stop="20261218130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: La lista de Erick</title>
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Encuentro en la noche (1952, Dir. Fritz Lang)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261218150000 -0600" stop="20261218153000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261218153000 -0600" stop="20261218160000 -0600" channel="quinceucr.cr">
+    <title lang="es">RPM Revoluciones por minuto</title>
+  </programme>
+  <programme start="20261218160000 -0600" stop="20261218163000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Ladrilleros</title>
+  </programme>
+  <programme start="20261218163000 -0600" stop="20261218170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ciencia de la música: Episodios 9 y 10</title>
+  </programme>
+  <programme start="20261218170000 -0600" stop="20261218180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: El cuerpo y el deseo - ¿Cómo podemos influir en nuestra excitación?</title>
+  </programme>
+  <programme start="20261218180000 -0600" stop="20261218190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Interferencia</title>
+  </programme>
+  <programme start="20261218190000 -0600" stop="20261218193000 -0600" channel="quinceucr.cr">
+    <title lang="es">DW Noticias</title>
+  </programme>
+  <programme start="20261218193000 -0600" stop="20261218200000 -0600" channel="quinceucr.cr">
+    <title lang="es">Economía y Sociedad: Mejor IPC, con Alejandro Urbina Gutiérrez</title>
+  </programme>
+  <programme start="20261218200000 -0600" stop="20261218210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Una Mirada: 45 aniversario Compañía de Danza UNA</title>
+  </programme>
+  <programme start="20261218210000 -0600" stop="20261218220000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sexo luego existo: Poliamor - Amar a más de uno</title>
+  </programme>
+  <programme start="20261218220000 -0600" stop="20261218230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: El cuerpo y el deseo - ¿Cómo podemos influir en nuestra excitación?</title>
+  </programme>
+  <programme start="20261218230000 -0600" stop="20261219000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Dire Straits</title>
   </programme>
 </tv>
