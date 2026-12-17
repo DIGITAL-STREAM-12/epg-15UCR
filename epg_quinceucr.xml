@@ -3,109 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261216000000 -0600" stop="20261216020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Me siento rejuvenecer (1952, Dirección Howard Hawks)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261216020000 -0600" stop="20261216023000 -0600" channel="quinceucr.cr">
-    <title lang="es">Ciencia de la música: Episodios 5 y 6</title>
-  </programme>
-  <programme start="20261216023000 -0600" stop="20261216030000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 920</title>
-  </programme>
-  <programme start="20261216030000 -0600" stop="20261216033000 -0600" channel="quinceucr.cr">
-    <title lang="es">Especiales Quince UCR: Encuentros afrocostarricenses: María Laura Stephen conversa con Carmen Hutchinson y Marva Spence sobre el libro "Rescatando la memoria".</title>
-  </programme>
-  <programme start="20261216033000 -0600" stop="20261216040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Conciencia: Gordofobia con Camilo Retana</title>
-  </programme>
-  <programme start="20261216040000 -0600" stop="20261216050000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sexo luego existo: Poliamor - Amar a más de uno</title>
-  </programme>
-  <programme start="20261216050000 -0600" stop="20261216060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: RPWL</title>
-  </programme>
-  <programme start="20261216060000 -0600" stop="20261216063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261216063000 -0600" stop="20261216070000 -0600" channel="quinceucr.cr">
-    <title lang="es">GlobalES</title>
-  </programme>
-  <programme start="20261216070000 -0600" stop="20261216080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desayunos de Radio Universidad Argentina Artavia y Gustavo Araya</title>
-  </programme>
-  <programme start="20261216080000 -0600" stop="20261216083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Camaroneros</title>
-  </programme>
-  <programme start="20261216083000 -0600" stop="20261216090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Ombligo de la Tierra: Feminismo, migración y masculinidades</title>
-  </programme>
-  <programme start="20261216090000 -0600" stop="20261216093000 -0600" channel="quinceucr.cr">
-    <title lang="es">¿Cómo te afecta? - ¿Está en crisis el formato de los influencers?</title>
-  </programme>
-  <programme start="20261216093000 -0600" stop="20261216100000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libros al aire: La sociedad del bienestar: Historia de la "izquierda democrática" costarricense (1948-1978) con David Díaz.</title>
-  </programme>
-  <programme start="20261216100000 -0600" stop="20261216110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: El cabello de mi papá - La historia de una violación</title>
-  </programme>
-  <programme start="20261216110000 -0600" stop="20261216113000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Camaroneros</title>
-  </programme>
-  <programme start="20261216113000 -0600" stop="20261216120000 -0600" channel="quinceucr.cr">
-    <title lang="es">GlobalES</title>
-  </programme>
-  <programme start="20261216120000 -0600" stop="20261216123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261216123000 -0600" stop="20261216130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: El África de Lumumba</title>
-  </programme>
-  <programme start="20261216130000 -0600" stop="20261216150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Me siento rejuvenecer (1952, Dirección Howard Hawks)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261216150000 -0600" stop="20261216153000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261216153000 -0600" stop="20261216160000 -0600" channel="quinceucr.cr">
-    <title lang="es">GlobalES</title>
-  </programme>
-  <programme start="20261216160000 -0600" stop="20261216163000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Camaroneros</title>
-  </programme>
-  <programme start="20261216163000 -0600" stop="20261216170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Ciencia de la música: Episodios 5 y 6</title>
-  </programme>
-  <programme start="20261216170000 -0600" stop="20261216180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: El cabello de mi papá - La historia de una violación</title>
-  </programme>
-  <programme start="20261216180000 -0600" stop="20261216190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Interferencia</title>
-  </programme>
-  <programme start="20261216190000 -0600" stop="20261216193000 -0600" channel="quinceucr.cr">
-    <title lang="es">DW Noticias</title>
-  </programme>
-  <programme start="20261216193000 -0600" stop="20261216200000 -0600" channel="quinceucr.cr">
-    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 920</title>
-  </programme>
-  <programme start="20261216200000 -0600" stop="20261216203000 -0600" channel="quinceucr.cr">
-    <title lang="es">Especiales Quince UCR: Encuentros afrocostarricenses: María Laura Stephen conversa con Carmen Hutchinson y Marva Spence sobre el libro "Rescatando la memoria".</title>
-  </programme>
-  <programme start="20261216203000 -0600" stop="20261216210000 -0600" channel="quinceucr.cr">
-    <title lang="es">Conciencia: Gordofobia con Camilo Retana</title>
-  </programme>
-  <programme start="20261216210000 -0600" stop="20261216220000 -0600" channel="quinceucr.cr">
-    <title lang="es">Tocando base: Episodio 3</title>
-  </programme>
-  <programme start="20261216220000 -0600" stop="20261216230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Documental: El cabello de mi papá - La historia de una violación</title>
-  </programme>
-  <programme start="20261216230000 -0600" stop="20261217000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: RPWL</title>
-  </programme>
   <programme start="20261217000000 -0600" stop="20261217020000 -0600" channel="quinceucr.cr">
     <title lang="es">Por Siempre Cine: No estamos casados (1952, Dir. Edmund Goulding)</title>
     <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
@@ -299,5 +196,93 @@
   </programme>
   <programme start="20261218230000 -0600" stop="20261219000000 -0600" channel="quinceucr.cr">
     <title lang="es">Música Progresiva: Dire Straits</title>
+  </programme>
+  <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: El hombre que vino a cenar, dirección: William Keighley, 1942 (ciclo de clásicos de navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261219020000 -0600" stop="20261219040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palco Preferencial: ¡Pura clásica!: Harmonía del Parnás.</title>
+  </programme>
+  <programme start="20261219040000 -0600" stop="20261219050000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Frank Zappa: Cheaper than cheep Parte 2, grabada en el año 1974 en la sala de ensayos de Zappa en Los Ángeles.</title>
+  </programme>
+  <programme start="20261219050000 -0600" stop="20261219060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Pandemonium</title>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219063000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano</title>
+  </programme>
+  <programme start="20261219063000 -0600" stop="20261219070000 -0600" channel="quinceucr.cr">
+    <title lang="es">Euromaxx</title>
+  </programme>
+  <programme start="20261219070000 -0600" stop="20261219073000 -0600" channel="quinceucr.cr">
+    <title lang="es">Panda Chino: Episodio 32</title>
+  </programme>
+  <programme start="20261219073000 -0600" stop="20261219080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Clubes son Amores: Club Deportivo Norte de Armstrong</title>
+  </programme>
+  <programme start="20261219080000 -0600" stop="20261219083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Así me fue: Jaral del Progreso</title>
+  </programme>
+  <programme start="20261219083000 -0600" stop="20261219090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Economía y Sociedad: Mejor IPC, con Alejandro Urbina Gutiérrez</title>
+  </programme>
+  <programme start="20261219090000 -0600" stop="20261219100000 -0600" channel="quinceucr.cr">
+    <title lang="es">Una Mirada: 45 aniversario Compañía de Danza UNA</title>
+  </programme>
+  <programme start="20261219100000 -0600" stop="20261219103000 -0600" channel="quinceucr.cr">
+    <title lang="es">Fuerza Latina</title>
+  </programme>
+  <programme start="20261219103000 -0600" stop="20261219110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Euromaxx</title>
+  </programme>
+  <programme start="20261219110000 -0600" stop="20261219113000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 921</title>
+  </programme>
+  <programme start="20261219113000 -0600" stop="20261219120000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 330</title>
+  </programme>
+  <programme start="20261219120000 -0600" stop="20261219123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20261219123000 -0600" stop="20261219130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Reporta</title>
+  </programme>
+  <programme start="20261219130000 -0600" stop="20261219133000 -0600" channel="quinceucr.cr">
+    <title lang="es">Q -Deportes: Gary Altamirano</title>
+  </programme>
+  <programme start="20261219133000 -0600" stop="20261219140000 -0600" channel="quinceucr.cr">
+    <title lang="es">Así me fue: Jaral del Progreso</title>
+  </programme>
+  <programme start="20261219140000 -0600" stop="20261219150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Tocando base: Episodio 3</title>
+  </programme>
+  <programme start="20261219150000 -0600" stop="20261219170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: El hombre que vino a cenar, dirección: William Keighley, 1942 (ciclo de clásicos de navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261219170000 -0600" stop="20261219173000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - 921</title>
+  </programme>
+  <programme start="20261219173000 -0600" stop="20261219180000 -0600" channel="quinceucr.cr">
+    <title lang="es">NCC: Noticiero Científico y Cultural Iberoamericano - Salud - 330</title>
+  </programme>
+  <programme start="20261219180000 -0600" stop="20261219190000 -0600" channel="quinceucr.cr">
+    <title lang="es">El Museo del Viento: Ana Castro</title>
+  </programme>
+  <programme start="20261219190000 -0600" stop="20261219200000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sexo luego existo: Poliamor - Amar a más de uno</title>
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219220000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palco Preferencial: ¡Pura clásica!: Harmonía del Parnás.</title>
+  </programme>
+  <programme start="20261219220000 -0600" stop="20261219230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Frank Zappa: Cheaper than cheep Parte 2, grabada en el año 1974 en la sala de ensayos de Zappa en Los Ángeles.</title>
+  </programme>
+  <programme start="20261219230000 -0600" stop="20261220000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Pandemonium</title>
   </programme>
 </tv>
