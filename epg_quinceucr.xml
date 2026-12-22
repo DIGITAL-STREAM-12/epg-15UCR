@@ -3,98 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261221060000 -0600" stop="20261221063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261221063000 -0600" stop="20261221070000 -0600" channel="quinceucr.cr">
-    <title lang="es">Visión Futuro</title>
-  </programme>
-  <programme start="20261221070000 -0600" stop="20261221073000 -0600" channel="quinceucr.cr">
-    <title lang="es">Tocando Base: reality documental de los Bravos de León. Capítulo 1</title>
-  </programme>
-  <programme start="20261221073000 -0600" stop="20261221080000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Cartas sobre la mesa</title>
-  </programme>
-  <programme start="20261221080000 -0600" stop="20261221083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libros al aire: La sociedad del bienestar: Historia de la "izquierda democrática" costarricense (1948-1978) con David Díaz.</title>
-  </programme>
-  <programme start="20261221083000 -0600" stop="20261221090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Economía y Sociedad: Mejor IPC, con Alejandro Urbina Gutiérrez</title>
-  </programme>
-  <programme start="20261221090000 -0600" stop="20261221093000 -0600" channel="quinceucr.cr">
-    <title lang="es">Q -Deportes: Gary Altamirano</title>
-  </programme>
-  <programme start="20261221093000 -0600" stop="20261221100000 -0600" channel="quinceucr.cr">
-    <title lang="es">Conciencia: Gordofobia con Camilo Retana</title>
-  </programme>
-  <programme start="20261221100000 -0600" stop="20261221103000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodio 1</title>
-  </programme>
-  <programme start="20261221103000 -0600" stop="20261221110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodio 2</title>
-  </programme>
-  <programme start="20261221110000 -0600" stop="20261221113000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Bandas Nacionales</title>
-  </programme>
-  <programme start="20261221113000 -0600" stop="20261221120000 -0600" channel="quinceucr.cr">
-    <title lang="es">Visión Futuro</title>
-  </programme>
-  <programme start="20261221120000 -0600" stop="20261221123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261221123000 -0600" stop="20261221130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Cartas sobre la mesa</title>
-  </programme>
-  <programme start="20261221130000 -0600" stop="20261221150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Christmas Holiday, Dirección: Robert Siodmak, 1944 (ciclo clásicos de navidad)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261221150000 -0600" stop="20261221153000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261221153000 -0600" stop="20261221160000 -0600" channel="quinceucr.cr">
-    <title lang="es">Visión Futuro</title>
-  </programme>
-  <programme start="20261221160000 -0600" stop="20261221163000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Bandas Nacionales</title>
-  </programme>
-  <programme start="20261221163000 -0600" stop="20261221170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Flor indígena: Episodio 1 - Con raíz náhuatl</title>
-  </programme>
-  <programme start="20261221170000 -0600" stop="20261221173000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodio 1</title>
-  </programme>
-  <programme start="20261221173000 -0600" stop="20261221180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodio 2</title>
-  </programme>
-  <programme start="20261221180000 -0600" stop="20261221183000 -0600" channel="quinceucr.cr">
-    <title lang="es">Tocando Base: reality documental de los Bravos de León. Capítulo 1</title>
-  </programme>
-  <programme start="20261221183000 -0600" stop="20261221190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Blanca Navidad: el mensaje</title>
-  </programme>
-  <programme start="20261221190000 -0600" stop="20261221200000 -0600" channel="quinceucr.cr">
-    <title lang="es">Nexos: 40 años tejiendo historias: nuestra vida en el PIAM</title>
-  </programme>
-  <programme start="20261221200000 -0600" stop="20261221203000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palabra de Mujer: Mujeres artesanas de Monteverde: la trayectoria del CASEM</title>
-  </programme>
-  <programme start="20261221203000 -0600" stop="20261221210000 -0600" channel="quinceucr.cr">
-    <title lang="es">¿Quién cuida y cómo?: Imaginando una sociedad donde nos cuidamos</title>
-  </programme>
-  <programme start="20261221210000 -0600" stop="20261221220000 -0600" channel="quinceucr.cr">
-    <title lang="es">Pandemonium</title>
-  </programme>
-  <programme start="20261221220000 -0600" stop="20261221223000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodio 1</title>
-  </programme>
-  <programme start="20261221223000 -0600" stop="20261221230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodio 2</title>
-  </programme>
-  <programme start="20261221230000 -0600" stop="20261222000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Poil &amp; Junko Ueda</title>
-  </programme>
   <programme start="20261222000000 -0600" stop="20261222020000 -0600" channel="quinceucr.cr">
     <title lang="es">Por siempre cine: Ojos Cariñosos Dirección: David Butler, 1934 (Ciclo Clásicos de Navidad)</title>
     <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
@@ -327,5 +235,105 @@
   </programme>
   <programme start="20261223230000 -0600" stop="20261224000000 -0600" channel="quinceucr.cr">
     <title lang="es">Música Progresiva: Big Big Train I parte</title>
+  </programme>
+  <programme start="20261224000000 -0600" stop="20261224020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: Hurto, Inc Dirección: Lloyd Bacon, 1942 (Ciclo Clásicos de Navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261224020000 -0600" stop="20261224023000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desde la U: Especial Cuentos con Rodolfo González</title>
+  </programme>
+  <programme start="20261224023000 -0600" stop="20261224030000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desde la U: informaciones sobre la vida universitaria</title>
+  </programme>
+  <programme start="20261224030000 -0600" stop="20261224050000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palco Preferencial: OSUCR XI Concierto de Navidad y Fin de año</title>
+  </programme>
+  <programme start="20261224050000 -0600" stop="20261224060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Big Big Train II parte</title>
+  </programme>
+  <programme start="20261224060000 -0600" stop="20261224063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261224063000 -0600" stop="20261224070000 -0600" channel="quinceucr.cr">
+    <title lang="es">Hecho en Alemania</title>
+  </programme>
+  <programme start="20261224070000 -0600" stop="20261224073000 -0600" channel="quinceucr.cr">
+    <title lang="es">Tocando Base: reality documental de los Bravos de León. Capítulo 4</title>
+  </programme>
+  <programme start="20261224073000 -0600" stop="20261224080000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Entrevista</title>
+  </programme>
+  <programme start="20261224080000 -0600" stop="20261224083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Tipógrafos</title>
+  </programme>
+  <programme start="20261224083000 -0600" stop="20261224093000 -0600" channel="quinceucr.cr">
+    <title lang="es">Frecuencia Lavanda: Foffo Goddy Navidad</title>
+  </programme>
+  <programme start="20261224093000 -0600" stop="20261224100000 -0600" channel="quinceucr.cr">
+    <title lang="es">Conciencia: especial de Navidad: ConCiencia al regalar</title>
+  </programme>
+  <programme start="20261224100000 -0600" stop="20261224103000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libre y ocupado: Episodio 7</title>
+  </programme>
+  <programme start="20261224103000 -0600" stop="20261224110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libre y ocupado: Episodios 8 Final</title>
+  </programme>
+  <programme start="20261224110000 -0600" stop="20261224113000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Tipógrafos</title>
+  </programme>
+  <programme start="20261224113000 -0600" stop="20261224120000 -0600" channel="quinceucr.cr">
+    <title lang="es">Hecho en Alemania</title>
+  </programme>
+  <programme start="20261224120000 -0600" stop="20261224123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20261224123000 -0600" stop="20261224130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Entrevista</title>
+  </programme>
+  <programme start="20261224130000 -0600" stop="20261224150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: Hurto, Inc Dirección: Lloyd Bacon, 1942 (Ciclo Clásicos de Navidad)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261224150000 -0600" stop="20261224153000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261224153000 -0600" stop="20261224160000 -0600" channel="quinceucr.cr">
+    <title lang="es">Hecho en Alemania</title>
+  </programme>
+  <programme start="20261224160000 -0600" stop="20261224163000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Tipógrafos</title>
+  </programme>
+  <programme start="20261224163000 -0600" stop="20261224170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Flor indígena: Episodio 4 - Emprendimiento autóctono</title>
+  </programme>
+  <programme start="20261224170000 -0600" stop="20261224173000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libre y ocupado: Episodio 7</title>
+  </programme>
+  <programme start="20261224173000 -0600" stop="20261224180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libre y ocupado: Episodios 8 Final</title>
+  </programme>
+  <programme start="20261224180000 -0600" stop="20261224183000 -0600" channel="quinceucr.cr">
+    <title lang="es">Tocando Base: reality documental de los Bravos de León. Capítulo 4</title>
+  </programme>
+  <programme start="20261224183000 -0600" stop="20261224190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Blanca Navidad: La amiga</title>
+  </programme>
+  <programme start="20261224190000 -0600" stop="20261224200000 -0600" channel="quinceucr.cr">
+    <title lang="es">Desde la U: Especial Cuentos con Rodolfo González</title>
+  </programme>
+  <programme start="20261224200000 -0600" stop="20261224220000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palco Preferencial: OSUCR XI Concierto de Navidad y Fin de año</title>
+  </programme>
+  <programme start="20261224220000 -0600" stop="20261224223000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libre y ocupado: Episodio 7</title>
+  </programme>
+  <programme start="20261224223000 -0600" stop="20261224230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Libre y ocupado: Episodios 8 Final</title>
+  </programme>
+  <programme start="20261224230000 -0600" stop="20261225000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Big Big Train II parte</title>
   </programme>
 </tv>
