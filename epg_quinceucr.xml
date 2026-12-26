@@ -3,109 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261225000000 -0600" stop="20261225020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: El orgullo de los marines, Dirección: Delmer Daves, 1945 (Ciclo Clásicos de Navidad)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261225020000 -0600" stop="20261225023000 -0600" channel="quinceucr.cr">
-    <title lang="es">Flor indígena: Episodio 5 - Nuestra identidad</title>
-  </programme>
-  <programme start="20261225023000 -0600" stop="20261225030000 -0600" channel="quinceucr.cr">
-    <title lang="es">Economía y Sociedad: Escuela Administración de Negocios UCR en el territorio y Navidad con Carlos Vargas Vargas</title>
-  </programme>
-  <programme start="20261225030000 -0600" stop="20261225040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Una Mirada: Concierto internacional de música de la UNA</title>
-  </programme>
-  <programme start="20261225040000 -0600" stop="20261225050000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: Johann Sebastian Bach - Oratorio de Navidad Partes I y II</title>
-  </programme>
-  <programme start="20261225050000 -0600" stop="20261225060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Rick Wakeman</title>
-  </programme>
-  <programme start="20261225060000 -0600" stop="20261225063000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: La lista de Erick</title>
-  </programme>
-  <programme start="20261225063000 -0600" stop="20261225070000 -0600" channel="quinceucr.cr">
-    <title lang="es">RPM Revoluciones por minuto</title>
-  </programme>
-  <programme start="20261225070000 -0600" stop="20261225073000 -0600" channel="quinceucr.cr">
-    <title lang="es">Tocando Base: reality documental de los Bravos de León. Capítulo 5</title>
-  </programme>
-  <programme start="20261225073000 -0600" stop="20261225080000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: La lista de Erick</title>
-  </programme>
-  <programme start="20261225080000 -0600" stop="20261225090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Desde la U: Especial Cuentos con Rodolfo González</title>
-  </programme>
-  <programme start="20261225090000 -0600" stop="20261225100000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: OSUCR XI Concierto de Navidad y Fin de año</title>
-  </programme>
-  <programme start="20261225100000 -0600" stop="20261225103000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodios 7 reprisse</title>
-  </programme>
-  <programme start="20261225103000 -0600" stop="20261225110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodios 8 reprisse</title>
-  </programme>
-  <programme start="20261225110000 -0600" stop="20261225113000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Ebanistas</title>
-  </programme>
-  <programme start="20261225113000 -0600" stop="20261225120000 -0600" channel="quinceucr.cr">
-    <title lang="es">RPM Revoluciones por minuto</title>
-  </programme>
-  <programme start="20261225120000 -0600" stop="20261225123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261225123000 -0600" stop="20261225130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: La lista de Erick</title>
-  </programme>
-  <programme start="20261225130000 -0600" stop="20261225150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por siempre cine: El orgullo de los marines, Dirección: Delmer Daves, 1945 (Ciclo Clásicos de Navidad)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261225150000 -0600" stop="20261225153000 -0600" channel="quinceucr.cr">
-    <title lang="es">Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261225153000 -0600" stop="20261225160000 -0600" channel="quinceucr.cr">
-    <title lang="es">RPM Revoluciones por minuto</title>
-  </programme>
-  <programme start="20261225160000 -0600" stop="20261225163000 -0600" channel="quinceucr.cr">
-    <title lang="es">Forjadores: Ebanistas</title>
-  </programme>
-  <programme start="20261225163000 -0600" stop="20261225170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Flor indígena: Episodio 5 - Nuestra identidad</title>
-  </programme>
-  <programme start="20261225170000 -0600" stop="20261225173000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodios 7 reprisse</title>
-  </programme>
-  <programme start="20261225173000 -0600" stop="20261225180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Libre y ocupado: Episodios 8 reprisse</title>
-  </programme>
-  <programme start="20261225180000 -0600" stop="20261225183000 -0600" channel="quinceucr.cr">
-    <title lang="es">Tocando Base: reality documental de los Bravos de León. Capítulo 5</title>
-  </programme>
-  <programme start="20261225183000 -0600" stop="20261225190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Blanca Navidad: La inversión y la Cena</title>
-  </programme>
-  <programme start="20261225190000 -0600" stop="20261225193000 -0600" channel="quinceucr.cr">
-    <title lang="es">DW Noticias</title>
-  </programme>
-  <programme start="20261225193000 -0600" stop="20261225200000 -0600" channel="quinceucr.cr">
-    <title lang="es">Economía y Sociedad: Escuela Administración de Negocios UCR en el territorio y Navidad con Carlos Vargas Vargas</title>
-  </programme>
-  <programme start="20261225200000 -0600" stop="20261225210000 -0600" channel="quinceucr.cr">
-    <title lang="es">Una Mirada: Concierto internacional de música de la UNA</title>
-  </programme>
-  <programme start="20261225210000 -0600" stop="20261225220000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: Johann Sebastian Bach - Oratorio de Navidad Partes I y II</title>
-  </programme>
-  <programme start="20261225220000 -0600" stop="20261225230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Palco Preferencial: Johann Sebastian Bach - Oratorio de Navidad Partes V y VI</title>
-  </programme>
-  <programme start="20261225230000 -0600" stop="20261226000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Música Progresiva: Rick Wakeman</title>
-  </programme>
   <programme start="20261226000000 -0600" stop="20261226020000 -0600" channel="quinceucr.cr">
     <title lang="es">Por Siempre Cine: Christmas Holiday, Dirección: Robert Siodmak, 1944 (ciclo clásicos de navidad)</title>
     <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
@@ -288,5 +185,74 @@
   </programme>
   <programme start="20261227230000 -0600" stop="20261227233000 -0600" channel="quinceucr.cr">
     <title lang="es">Palco Preferencial: Johann Sebastian Bach - Oratorio de Navidad Partes I y II</title>
+  </programme>
+  <programme start="20261228060000 -0600" stop="20261228063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Viaje por el mediterráneo Chipre</title>
+  </programme>
+  <programme start="20261228063000 -0600" stop="20261228070000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Barata y tóxica. El lado oscuro de la bisutería china</title>
+  </programme>
+  <programme start="20261228070000 -0600" stop="20261228073000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Transplante de órganos</title>
+  </programme>
+  <programme start="20261228073000 -0600" stop="20261228080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Robo del arte nazi</title>
+  </programme>
+  <programme start="20261228080000 -0600" stop="20261228083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Jefferson Caballero: del barrio al servidor</title>
+  </programme>
+  <programme start="20261228083000 -0600" stop="20261228090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Tatis: nivel mamá, nivel gamer</title>
+  </programme>
+  <programme start="20261228090000 -0600" stop="20261228110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Siguiendo mi camino 1944 Director Leo McCarey (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261228110000 -0600" stop="20261228120000 -0600" channel="quinceucr.cr">
+    <title lang="es">Cosmovisiones: Cosmovisión la manera de ver al mundo</title>
+  </programme>
+  <programme start="20261228120000 -0600" stop="20261228123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20261228123000 -0600" stop="20261228130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Cartas sobre la mesa</title>
+  </programme>
+  <programme start="20261228130000 -0600" stop="20261228150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Qué bello es vivir, Dirección: Frank Capra, EEUU, 1946 (Ciclo felices fiestas)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261228150000 -0600" stop="20261228170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Siguiendo mi camino 1944 Director Leo McCarey (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261228170000 -0600" stop="20261228180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Cosmovisiones: Cosmovisión la manera de ver al mundo</title>
+  </programme>
+  <programme start="20261228180000 -0600" stop="20261228183000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Jefferson Caballero: del barrio al servidor</title>
+  </programme>
+  <programme start="20261228183000 -0600" stop="20261228190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Tatis: nivel mamá, nivel gamer</title>
+  </programme>
+  <programme start="20261228190000 -0600" stop="20261228193000 -0600" channel="quinceucr.cr">
+    <title lang="es">DW Noticias</title>
+  </programme>
+  <programme start="20261228193000 -0600" stop="20261228200000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Cartas sobre la mesa</title>
+  </programme>
+  <programme start="20261228200000 -0600" stop="20261228210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 1 - 2</title>
+  </programme>
+  <programme start="20261228210000 -0600" stop="20261228223000 -0600" channel="quinceucr.cr">
+    <title lang="es">Domingo y la niebla, 2022, Costa Rica, director: Ariel Escalante.</title>
+  </programme>
+  <programme start="20261228223000 -0600" stop="20261228230000 -0600" channel="quinceucr.cr">
+    <title lang="es">No mires atrás: La hija del profe</title>
+  </programme>
+  <programme start="20261228230000 -0600" stop="20261229000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 1 - 2</title>
   </programme>
 </tv>
