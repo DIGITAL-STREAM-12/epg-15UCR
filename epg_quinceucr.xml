@@ -3,75 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261228060000 -0600" stop="20261228063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Viaje por el mediterráneo Chipre</title>
-  </programme>
-  <programme start="20261228063000 -0600" stop="20261228070000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Barata y tóxica. El lado oscuro de la bisutería china</title>
-  </programme>
-  <programme start="20261228070000 -0600" stop="20261228073000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Transplante de órganos</title>
-  </programme>
-  <programme start="20261228073000 -0600" stop="20261228080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Robo del arte nazi</title>
-  </programme>
-  <programme start="20261228080000 -0600" stop="20261228083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Jefferson Caballero: del barrio al servidor</title>
-  </programme>
-  <programme start="20261228083000 -0600" stop="20261228090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Tatis: nivel mamá, nivel gamer</title>
-  </programme>
-  <programme start="20261228090000 -0600" stop="20261228110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Siguiendo mi camino 1944 Director Leo McCarey (Ciclo Fin de año)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261228110000 -0600" stop="20261228120000 -0600" channel="quinceucr.cr">
-    <title lang="es">Cosmovisiones: Cosmovisión la manera de ver al mundo</title>
-  </programme>
-  <programme start="20261228120000 -0600" stop="20261228123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261228123000 -0600" stop="20261228130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Cartas sobre la mesa</title>
-  </programme>
-  <programme start="20261228130000 -0600" stop="20261228150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Qué bello es vivir, Dirección: Frank Capra, EEUU, 1946 (Ciclo felices fiestas)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261228150000 -0600" stop="20261228170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Siguiendo mi camino 1944 Director Leo McCarey (Ciclo Fin de año)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261228170000 -0600" stop="20261228180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Cosmovisiones: Cosmovisión la manera de ver al mundo</title>
-  </programme>
-  <programme start="20261228180000 -0600" stop="20261228183000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Jefferson Caballero: del barrio al servidor</title>
-  </programme>
-  <programme start="20261228183000 -0600" stop="20261228190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Tatis: nivel mamá, nivel gamer</title>
-  </programme>
-  <programme start="20261228190000 -0600" stop="20261228193000 -0600" channel="quinceucr.cr">
-    <title lang="es">DW Noticias</title>
-  </programme>
-  <programme start="20261228193000 -0600" stop="20261228200000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Cartas sobre la mesa</title>
-  </programme>
-  <programme start="20261228200000 -0600" stop="20261228210000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 1 - 2</title>
-  </programme>
-  <programme start="20261228210000 -0600" stop="20261228223000 -0600" channel="quinceucr.cr">
-    <title lang="es">Domingo y la niebla, 2022, Costa Rica, director: Ariel Escalante.</title>
-  </programme>
-  <programme start="20261228223000 -0600" stop="20261228230000 -0600" channel="quinceucr.cr">
-    <title lang="es">No mires atrás: La hija del profe</title>
-  </programme>
-  <programme start="20261228230000 -0600" stop="20261229000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 1 - 2</title>
-  </programme>
   <programme start="20261229000000 -0600" stop="20261229003000 -0600" channel="quinceucr.cr">
     <title lang="es">Zona docu: Viaje por el mediterráneo Egipto</title>
   </programme>
@@ -253,5 +184,96 @@
   </programme>
   <programme start="20261230230000 -0600" stop="20261231000000 -0600" channel="quinceucr.cr">
     <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 5 - 6</title>
+  </programme>
+  <programme start="20261231000000 -0600" stop="20261231003000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Viaje por el mediterráneo Marruecos</title>
+  </programme>
+  <programme start="20261231003000 -0600" stop="20261231010000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Yo elijo vivir</title>
+  </programme>
+  <programme start="20261231010000 -0600" stop="20261231013000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Insensibilación ante el caos</title>
+  </programme>
+  <programme start="20261231013000 -0600" stop="20261231020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Crucero en el tren caribeño</title>
+  </programme>
+  <programme start="20261231020000 -0600" stop="20261231040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Las ballenas de agosto 1987 Director Lindsay Anderson (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261231040000 -0600" stop="20261231060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Las ballenas de agosto 1987 Director Lindsay Anderson (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261231060000 -0600" stop="20261231063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Viaje por el mediterráneo Malta</title>
+  </programme>
+  <programme start="20261231063000 -0600" stop="20261231070000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Yo elijo vivir</title>
+  </programme>
+  <programme start="20261231070000 -0600" stop="20261231073000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Insensibilación ante el caos</title>
+  </programme>
+  <programme start="20261231073000 -0600" stop="20261231080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Crucero en el tren caribeño</title>
+  </programme>
+  <programme start="20261231080000 -0600" stop="20261231083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Carlos Ortega: el gamer del Multiverso</title>
+  </programme>
+  <programme start="20261231083000 -0600" stop="20261231090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Santiago Rojas: sobre ruedas y videojuegos</title>
+  </programme>
+  <programme start="20261231090000 -0600" stop="20261231110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Las ballenas de agosto 1987 Director Lindsay Anderson (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261231110000 -0600" stop="20261231120000 -0600" channel="quinceucr.cr">
+    <title lang="es">Cosmovisiones: La tierra y el agua</title>
+  </programme>
+  <programme start="20261231120000 -0600" stop="20261231123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20261231123000 -0600" stop="20261231130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Entrevista</title>
+  </programme>
+  <programme start="20261231130000 -0600" stop="20261231150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Vacaciones en Roma, Dirección: William Wyler, EEUU, 1953 (Ciclo felices fiestas)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261231150000 -0600" stop="20261231170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Las ballenas de agosto 1987 Director Lindsay Anderson (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20261231170000 -0600" stop="20261231180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Cosmovisiones: La tierra y el agua</title>
+  </programme>
+  <programme start="20261231180000 -0600" stop="20261231183000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Carlos Ortega: el gamer del Multiverso</title>
+  </programme>
+  <programme start="20261231183000 -0600" stop="20261231190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Santiago Rojas: sobre ruedas y videojuegos</title>
+  </programme>
+  <programme start="20261231190000 -0600" stop="20261231193000 -0600" channel="quinceucr.cr">
+    <title lang="es">DW Noticias</title>
+  </programme>
+  <programme start="20261231193000 -0600" stop="20261231200000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Entrevista</title>
+  </programme>
+  <programme start="20261231200000 -0600" stop="20261231210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 7 - 8</title>
+  </programme>
+  <programme start="20261231210000 -0600" stop="20261231223000 -0600" channel="quinceucr.cr">
+    <title lang="es">El sanatorio, 2010, Costa Rica, director: Miguel Gómez.</title>
+  </programme>
+  <programme start="20261231223000 -0600" stop="20261231230000 -0600" channel="quinceucr.cr">
+    <title lang="es">No mires atrás: Mamá</title>
+  </programme>
+  <programme start="20261231230000 -0600" stop="20270101000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: El señor de las 12</title>
   </programme>
 </tv>
