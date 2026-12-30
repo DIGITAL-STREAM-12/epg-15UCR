@@ -3,97 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20261229000000 -0600" stop="20261229003000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Viaje por el mediterráneo Egipto</title>
-  </programme>
-  <programme start="20261229003000 -0600" stop="20261229010000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: La magia de los colores</title>
-  </programme>
-  <programme start="20261229010000 -0600" stop="20261229013000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Periodistas y espías</title>
-  </programme>
-  <programme start="20261229013000 -0600" stop="20261229020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Hablemos de endometriosis</title>
-  </programme>
-  <programme start="20261229020000 -0600" stop="20261229040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Dejad paso al mañana 1937 Director Leo McCarey (Ciclo Fin de año)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261229040000 -0600" stop="20261229060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: El apartamento, Dirección: Billy Wilder, EEUU, 1945 (Ciclo felices fiestas)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261229060000 -0600" stop="20261229063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Viaje por el mediterráneo Andalucía</title>
-  </programme>
-  <programme start="20261229063000 -0600" stop="20261229070000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: La magia de los colores</title>
-  </programme>
-  <programme start="20261229070000 -0600" stop="20261229073000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Periodistas y espías</title>
-  </programme>
-  <programme start="20261229073000 -0600" stop="20261229080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Hablemos de endometriosis</title>
-  </programme>
-  <programme start="20261229080000 -0600" stop="20261229083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Tatiana Barbosa: Madre, streamer y competidora</title>
-  </programme>
-  <programme start="20261229083000 -0600" stop="20261229090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Andre Villate: Patadas, cables y consolas</title>
-  </programme>
-  <programme start="20261229090000 -0600" stop="20261229110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Dejad paso al mañana 1937 Director Leo McCarey (Ciclo Fin de año)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261229110000 -0600" stop="20261229120000 -0600" channel="quinceucr.cr">
-    <title lang="es">Cosmovisiones: Los dioses y la creación del mundo</title>
-  </programme>
-  <programme start="20261229120000 -0600" stop="20261229123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20261229123000 -0600" stop="20261229130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Entrevista</title>
-  </programme>
-  <programme start="20261229130000 -0600" stop="20261229150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: El apartamento, Dirección: Billy Wilder, EEUU, 1945 (Ciclo felices fiestas)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261229150000 -0600" stop="20261229170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Dejad paso al mañana 1937 Director Leo McCarey (Ciclo Fin de año)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20261229170000 -0600" stop="20261229180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Cosmovisiones: Los dioses y la creación del mundo</title>
-  </programme>
-  <programme start="20261229180000 -0600" stop="20261229183000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Tatiana Barbosa: Madre, streamer y competidora</title>
-  </programme>
-  <programme start="20261229183000 -0600" stop="20261229190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Andre Villate: Patadas, cables y consolas</title>
-  </programme>
-  <programme start="20261229190000 -0600" stop="20261229193000 -0600" channel="quinceucr.cr">
-    <title lang="es">DW Noticias</title>
-  </programme>
-  <programme start="20261229193000 -0600" stop="20261229200000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: Entrevista</title>
-  </programme>
-  <programme start="20261229200000 -0600" stop="20261229210000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 3 - 4</title>
-  </programme>
-  <programme start="20261229210000 -0600" stop="20261229223000 -0600" channel="quinceucr.cr">
-    <title lang="es">La casa Lobo, 2018, Chile, dirección: Joaquín Cociña y Cristóbal León.</title>
-  </programme>
-  <programme start="20261229223000 -0600" stop="20261229230000 -0600" channel="quinceucr.cr">
-    <title lang="es">No mires atrás: Tinta negra</title>
-  </programme>
-  <programme start="20261229230000 -0600" stop="20261230000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 3 - 4</title>
-  </programme>
   <programme start="20261230000000 -0600" stop="20261230003000 -0600" channel="quinceucr.cr">
     <title lang="es">Zona docu: Viaje por el mediterráneo Andalucía</title>
   </programme>
@@ -275,5 +184,96 @@
   </programme>
   <programme start="20261231230000 -0600" stop="20270101000000 -0600" channel="quinceucr.cr">
     <title lang="es">Documental: El señor de las 12</title>
+  </programme>
+  <programme start="20270101000000 -0600" stop="20270101003000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Viaje por el mediterráneo Malta</title>
+  </programme>
+  <programme start="20270101003000 -0600" stop="20270101010000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Llevar el bosque a la ciudad</title>
+  </programme>
+  <programme start="20270101010000 -0600" stop="20270101013000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Verde es la esperanza</title>
+  </programme>
+  <programme start="20270101013000 -0600" stop="20270101020000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Ovejas por los glaciares</title>
+  </programme>
+  <programme start="20270101020000 -0600" stop="20270101040000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: El cochecito 1960 Director Marco Ferreri (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20270101040000 -0600" stop="20270101060000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Los paraguas de Chesburgo, Dirección: Jacques Demy, Francia, 1964 (Ciclo felices fiestas)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20270101060000 -0600" stop="20270101063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Viaje por el mediterráneo Sicilia</title>
+  </programme>
+  <programme start="20270101063000 -0600" stop="20270101070000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Llevar el bosque a la ciudad</title>
+  </programme>
+  <programme start="20270101070000 -0600" stop="20270101073000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Verde es la esperanza</title>
+  </programme>
+  <programme start="20270101073000 -0600" stop="20270101080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Ovejas por los glaciares</title>
+  </programme>
+  <programme start="20270101080000 -0600" stop="20270101083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Samir Mendoza: el estratega</title>
+  </programme>
+  <programme start="20270101083000 -0600" stop="20270101090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Juan Camilo Yepes: Entre códigos y controles</title>
+  </programme>
+  <programme start="20270101090000 -0600" stop="20270101110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: El cochecito 1960 Director Marco Ferreri (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20270101110000 -0600" stop="20270101120000 -0600" channel="quinceucr.cr">
+    <title lang="es">Cosmovisiones: La muerte y el inframundo</title>
+  </programme>
+  <programme start="20270101120000 -0600" stop="20270101123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20270101123000 -0600" stop="20270101130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: La lista de Erick</title>
+  </programme>
+  <programme start="20270101130000 -0600" stop="20270101150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: Los paraguas de Chesburgo, Dirección: Jacques Demy, Francia, 1964 (Ciclo felices fiestas)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20270101150000 -0600" stop="20270101170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por Siempre Cine: El cochecito 1960 Director Marco Ferreri (Ciclo Fin de año)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20270101170000 -0600" stop="20270101180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Cosmovisiones: La muerte y el inframundo</title>
+  </programme>
+  <programme start="20270101180000 -0600" stop="20270101183000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Samir Mendoza: el estratega</title>
+  </programme>
+  <programme start="20270101183000 -0600" stop="20270101190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Gamers atletas: Juan Camilo Yepes: Entre códigos y controles</title>
+  </programme>
+  <programme start="20270101190000 -0600" stop="20270101193000 -0600" channel="quinceucr.cr">
+    <title lang="es">DW Noticias</title>
+  </programme>
+  <programme start="20270101193000 -0600" stop="20270101200000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: La lista de Erick</title>
+  </programme>
+  <programme start="20270101200000 -0600" stop="20270101210000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 9 - 10</title>
+  </programme>
+  <programme start="20270101210000 -0600" stop="20270101223000 -0600" channel="quinceucr.cr">
+    <title lang="es">It Follows, 2014, EE. UU., director: David Robert Mitchell.</title>
+  </programme>
+  <programme start="20270101223000 -0600" stop="20270101230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 7 - 8</title>
+  </programme>
+  <programme start="20270101230000 -0600" stop="20270102000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 9 - 10</title>
   </programme>
 </tv>
