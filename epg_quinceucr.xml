@@ -3,97 +3,6 @@
   <channel id="quinceucr.cr">
     <display-name lang="es">Quince UCR</display-name>
   </channel>
-  <programme start="20270101000000 -0600" stop="20270101003000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Viaje por el mediterráneo Malta</title>
-  </programme>
-  <programme start="20270101003000 -0600" stop="20270101010000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Llevar el bosque a la ciudad</title>
-  </programme>
-  <programme start="20270101010000 -0600" stop="20270101013000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Verde es la esperanza</title>
-  </programme>
-  <programme start="20270101013000 -0600" stop="20270101020000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Ovejas por los glaciares</title>
-  </programme>
-  <programme start="20270101020000 -0600" stop="20270101040000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: El cochecito 1960 Director Marco Ferreri (Ciclo Fin de año)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20270101040000 -0600" stop="20270101060000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Los paraguas de Chesburgo, Dirección: Jacques Demy, Francia, 1964 (Ciclo felices fiestas)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20270101060000 -0600" stop="20270101063000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Viaje por el mediterráneo Sicilia</title>
-  </programme>
-  <programme start="20270101063000 -0600" stop="20270101070000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Llevar el bosque a la ciudad</title>
-  </programme>
-  <programme start="20270101070000 -0600" stop="20270101073000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Verde es la esperanza</title>
-  </programme>
-  <programme start="20270101073000 -0600" stop="20270101080000 -0600" channel="quinceucr.cr">
-    <title lang="es">Zona docu: Ovejas por los glaciares</title>
-  </programme>
-  <programme start="20270101080000 -0600" stop="20270101083000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Samir Mendoza: el estratega</title>
-  </programme>
-  <programme start="20270101083000 -0600" stop="20270101090000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Juan Camilo Yepes: Entre códigos y controles</title>
-  </programme>
-  <programme start="20270101090000 -0600" stop="20270101110000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: El cochecito 1960 Director Marco Ferreri (Ciclo Fin de año)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20270101110000 -0600" stop="20270101120000 -0600" channel="quinceucr.cr">
-    <title lang="es">Cosmovisiones: La muerte y el inframundo</title>
-  </programme>
-  <programme start="20270101120000 -0600" stop="20270101123000 -0600" channel="quinceucr.cr">
-    <title lang="es">Actualidad en análisis</title>
-  </programme>
-  <programme start="20270101123000 -0600" stop="20270101130000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: La lista de Erick</title>
-  </programme>
-  <programme start="20270101130000 -0600" stop="20270101150000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: Los paraguas de Chesburgo, Dirección: Jacques Demy, Francia, 1964 (Ciclo felices fiestas)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20270101150000 -0600" stop="20270101170000 -0600" channel="quinceucr.cr">
-    <title lang="es">Por Siempre Cine: El cochecito 1960 Director Marco Ferreri (Ciclo Fin de año)</title>
-    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
-    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
-  </programme>
-  <programme start="20270101170000 -0600" stop="20270101180000 -0600" channel="quinceucr.cr">
-    <title lang="es">Cosmovisiones: La muerte y el inframundo</title>
-  </programme>
-  <programme start="20270101180000 -0600" stop="20270101183000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Samir Mendoza: el estratega</title>
-  </programme>
-  <programme start="20270101183000 -0600" stop="20270101190000 -0600" channel="quinceucr.cr">
-    <title lang="es">Gamers atletas: Juan Camilo Yepes: Entre códigos y controles</title>
-  </programme>
-  <programme start="20270101190000 -0600" stop="20270101193000 -0600" channel="quinceucr.cr">
-    <title lang="es">DW Noticias</title>
-  </programme>
-  <programme start="20270101193000 -0600" stop="20270101200000 -0600" channel="quinceucr.cr">
-    <title lang="es">RT: La lista de Erick</title>
-  </programme>
-  <programme start="20270101200000 -0600" stop="20270101210000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 9 - 10</title>
-  </programme>
-  <programme start="20270101210000 -0600" stop="20270101223000 -0600" channel="quinceucr.cr">
-    <title lang="es">It Follows, 2014, EE. UU., director: David Robert Mitchell.</title>
-  </programme>
-  <programme start="20270101223000 -0600" stop="20270101230000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 7 - 8</title>
-  </programme>
-  <programme start="20270101230000 -0600" stop="20270102000000 -0600" channel="quinceucr.cr">
-    <title lang="es">Sombras y susurros: mitos y leyendas de Santander. Episodios 9 - 10</title>
-  </programme>
   <programme start="20270102000000 -0600" stop="20270102003000 -0600" channel="quinceucr.cr">
     <title lang="es">Zona docu: Viaje por el mediterráneo Sicilia</title>
   </programme>
@@ -268,5 +177,85 @@
   </programme>
   <programme start="20270103230000 -0600" stop="20270103233000 -0600" channel="quinceucr.cr">
     <title lang="es">Cosmovisiones: Los espacios arquitectónicos y las pinturas</title>
+  </programme>
+  <programme start="20270104060000 -0600" stop="20270104063000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20270104063000 -0600" stop="20270104070000 -0600" channel="quinceucr.cr">
+    <title lang="es">Visión Futuro</title>
+  </programme>
+  <programme start="20270104070000 -0600" stop="20270104080000 -0600" channel="quinceucr.cr">
+    <title lang="es">Tocando Base: reality documental de los Bravos de León. Capítulo 6</title>
+  </programme>
+  <programme start="20270104080000 -0600" stop="20270104083000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Tranvía por Breslavia</title>
+  </programme>
+  <programme start="20270104083000 -0600" stop="20270104090000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: El fenómeno lector de la generación Z</title>
+  </programme>
+  <programme start="20270104090000 -0600" stop="20270104093000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Tras las huellas de los traficantes de cachorros</title>
+  </programme>
+  <programme start="20270104093000 -0600" stop="20270104100000 -0600" channel="quinceucr.cr">
+    <title lang="es">Zona docu: Trans tres generaciones</title>
+  </programme>
+  <programme start="20270104100000 -0600" stop="20270104110000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Creativa y luchadora - Ciudad de México de Noche</title>
+  </programme>
+  <programme start="20270104110000 -0600" stop="20270104113000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Fotógrafos</title>
+  </programme>
+  <programme start="20270104113000 -0600" stop="20270104120000 -0600" channel="quinceucr.cr">
+    <title lang="es">Visión Futuro</title>
+  </programme>
+  <programme start="20270104120000 -0600" stop="20270104123000 -0600" channel="quinceucr.cr">
+    <title lang="es">Actualidad en análisis</title>
+  </programme>
+  <programme start="20270104123000 -0600" stop="20270104130000 -0600" channel="quinceucr.cr">
+    <title lang="es">RT: Cartas sobre la mesa</title>
+  </programme>
+  <programme start="20270104130000 -0600" stop="20270104150000 -0600" channel="quinceucr.cr">
+    <title lang="es">Por siempre cine: Testigo por accidente, Richard Fleischer, 1952 (Ciclo de cine de Marie Windsor)</title>
+    <desc lang="es">Por Siempre Cine es un ciclo de cine clásico y cultural transmitido por 15 UCR (Televisión de la Universidad de Costa Rica), en colaboración con el Centro Costarricense de Producción Cinematográfica(Centro de Cine).</desc>
+    <icon src="https://quince.ucr.ac.cr/wp-content/uploads/2026/11/porsiemprecine.png" />
+  </programme>
+  <programme start="20270104150000 -0600" stop="20270104153000 -0600" channel="quinceucr.cr">
+    <title lang="es">Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20270104153000 -0600" stop="20270104160000 -0600" channel="quinceucr.cr">
+    <title lang="es">Visión Futuro</title>
+  </programme>
+  <programme start="20270104160000 -0600" stop="20270104163000 -0600" channel="quinceucr.cr">
+    <title lang="es">Forjadores: Fotógrafos</title>
+  </programme>
+  <programme start="20270104163000 -0600" stop="20270104170000 -0600" channel="quinceucr.cr">
+    <title lang="es">Ciencia de la música: Episodios 11 y 12</title>
+  </programme>
+  <programme start="20270104170000 -0600" stop="20270104180000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Creativa y luchadora - Ciudad de México de Noche</title>
+  </programme>
+  <programme start="20270104180000 -0600" stop="20270104190000 -0600" channel="quinceucr.cr">
+    <title lang="es">Tocando Base: reality documental de los Bravos de León. Capítulo 6</title>
+  </programme>
+  <programme start="20270104190000 -0600" stop="20270104193000 -0600" channel="quinceucr.cr">
+    <title lang="es">DW Noticias</title>
+  </programme>
+  <programme start="20270104193000 -0600" stop="20270104200000 -0600" channel="quinceucr.cr">
+    <title lang="es">Nexos: Congreso Nacional de Alzheimer</title>
+  </programme>
+  <programme start="20270104200000 -0600" stop="20270104203000 -0600" channel="quinceucr.cr">
+    <title lang="es">Palabra de Mujer: “Madre, carajo”: una mirada trans a la maternidad y la familia</title>
+  </programme>
+  <programme start="20270104203000 -0600" stop="20270104210000 -0600" channel="quinceucr.cr">
+    <title lang="es">¿Quién cuida y cómo? Cuidar, ¿asunto de quién?</title>
+  </programme>
+  <programme start="20270104210000 -0600" stop="20270104220000 -0600" channel="quinceucr.cr">
+    <title lang="es">Pandemonium</title>
+  </programme>
+  <programme start="20270104220000 -0600" stop="20270104230000 -0600" channel="quinceucr.cr">
+    <title lang="es">Documental: Creativa y luchadora - Ciudad de México de Noche</title>
+  </programme>
+  <programme start="20270104230000 -0600" stop="20270105000000 -0600" channel="quinceucr.cr">
+    <title lang="es">Música Progresiva: Monika Roscher</title>
   </programme>
 </tv>
